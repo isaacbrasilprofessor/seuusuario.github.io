@@ -76,13 +76,12 @@ No celular, a foto aparece recortada em formato quadrado; prefira uma imagem com
 
 ## 3. Atualizar os links
 
-Os links aparecem em vários pontos (início, sobre, pesquisa e rodapé). Para trocar todos de uma vez, use a função **Localizar e substituir** do seu editor (no VS Code: `Ctrl+Shift+H`) em `index.html`:
+Os links aparecem em vários pontos (abas Sobre e Contato, rodapé e dados para o Google no topo do arquivo). Para trocar todos de uma vez, use a função **Localizar e substituir** do seu editor (no VS Code: `Ctrl+Shift+H`) em `index.html`:
 
-- Lattes: `https://buscatextual.cnpq.br/buscatextual/visualizacv.do`
-- LinkedIn: `https://www.linkedin.com/in/isaac-brasil-27abb013a/`
+- Lattes: `https://lattes.cnpq.br/2760966888054391`
+- LinkedIn: `https://www.linkedin.com/in/isaacbrasil/`
+- Instagram: `https://www.instagram.com/isaacbrasil.br/`
 - Substack: `https://isaacbrasil.substack.com/`
-
-> **Atenção ao Lattes:** o endereço atual abre a página genérica de consulta da Plataforma Lattes, não o seu currículo. Para apontar diretamente para ele, abra seu currículo no Lattes, copie o endereço completo da barra do navegador (algo como `http://lattes.cnpq.br/0000000000000000`) e substitua o link acima.
 
 Os links do LinkedIn e do Substack também aparecem no bloco `"sameAs"` (dados estruturados para buscadores), no início de `index.html`. Ao obter o link direto do Lattes, adicione-o ali também.
 
