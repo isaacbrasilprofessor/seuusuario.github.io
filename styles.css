@@ -36,3 +36,77 @@ footer{height:84px;background:var(--sand);border-top:1px solid var(--line);font-
 
 /* Telas baixas (notebooks) */
 @media(max-height:700px) and (min-width:761px){.hero{padding-top:25px;padding-bottom:22px}.feature{padding:28px 0}.feature-panel{min-height:190px}.feature-panel h3{font-size:27px}}
+
+/* Aba Palestra: layout em coluna única, mais espaçado */
+.hero{min-height:auto;padding-top:76px;padding-bottom:60px}.hero h1{margin:0}
+.feature{min-height:auto;padding:64px 0 76px}
+.feature-stack{display:flex;flex-direction:column;align-items:flex-start;gap:40px}.feature-stack>*{max-width:720px}
+.feature-intro h2{margin-top:12px}.feature-intro p{margin:0}.feature-intro .feature-points{margin:22px 0 0}
+.feature-stack .feature-panel{width:100%;min-height:0;padding:36px 0 0;border-top:1px solid rgba(53,91,85,.16);display:block}
+.feature-stack .feature-panel h3{margin:14px 0 14px}
+@media(max-width:760px){.hero{padding-top:44px;padding-bottom:36px}.feature{padding:44px 0 52px}.feature-stack{gap:30px}.feature-stack .feature-panel{padding:28px 0 0}}
+@media(max-height:700px) and (min-width:761px){.hero{padding-top:44px;padding-bottom:36px}.feature{padding:44px 0 52px}}
+
+/* Aba Sobre: texto à esquerda, instituições em lista vertical à direita */
+#sobre .section{padding-top:72px;padding-bottom:80px}
+#sobre .section-head{margin-bottom:44px}
+#sobre .about-grid{grid-template-columns:minmax(0,1.6fr) minmax(220px,.8fr);gap:88px;align-items:start}
+#sobre .about-text p{font-size:15px;max-width:640px}
+#sobre .about-text .lead{font-size:25px;margin-bottom:26px}
+#sobre .text-link{display:inline-block;margin-top:8px}
+#sobre .credentials{display:flex;flex-direction:column;margin-top:6px;border-bottom:0}
+#sobre .credential{padding:20px 0;border-bottom:1px solid var(--line)}
+#sobre .credential b{font-size:24px}
+#sobre .credential span{display:block;margin-top:2px;font-size:10px}
+@media(max-width:760px){#sobre .section{padding-top:40px;padding-bottom:48px}#sobre .section-head{margin-bottom:28px}#sobre .about-grid{grid-template-columns:1fr;gap:36px}#sobre .about-text .lead{font-size:21px}}
+#sobre .about-text .btn{margin-top:14px}
+
+/* Rodapé mais alto: informações à esquerda, links em coluna à direita */
+main{height:calc(100dvh - 236px)}
+footer{height:154px}
+.footer-inner{align-items:center}
+.footer-info{display:flex;flex-direction:column;gap:8px}
+.footer-info .footer-meta{display:block;font-size:12px}
+.footer-links{flex-direction:column;align-items:flex-end;gap:8px;font-size:13px}
+@media(max-width:760px){main{height:calc(100dvh - 216px)}footer{height:100px}.footer-inner{flex-direction:row;justify-content:space-between;align-items:center;gap:12px}.footer-info{gap:4px}.footer-info .footer-meta{display:none}.footer-links{order:0;flex-direction:column;align-items:flex-end;gap:2px;font-size:11px}}
+
+/* Rodapé solto: a página rola e o rodapé aparece ao final */
+html,body{height:auto;overflow:visible}
+header{position:sticky;top:0}
+main{height:auto;min-height:calc(100dvh - 82px);overflow:visible}
+.tab-panel{height:auto;overflow:visible}
+.footer-links a{color:var(--teal-dark);font-weight:700}
+.footer-links a:hover{color:var(--teal)}
+@media(max-width:760px){main{height:auto;min-height:calc(100dvh - 116px)}}
+
+/* Abas Reflexões e Contato: seção única, centralizada na página */
+#reflexoes.active,#contato.active{min-height:calc(100dvh - 82px);display:flex}
+#reflexoes .ideas,#contato .contact{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding-top:56px;padding-bottom:56px}
+#reflexoes .ideas-grid{display:flex;justify-content:center;text-align:center}
+#reflexoes .ideas-grid>div{max-width:620px}
+#reflexoes .ideas p{margin-left:auto;margin-right:auto}
+#reflexoes .ideas .btn{margin-top:10px}
+#contato .contact{width:100%}
+#contato .contact-box{max-width:720px;margin:auto;flex-direction:column;justify-content:center;text-align:center;background:transparent}
+#contato .contact-box p{margin:0 auto}
+#contato .contact-box .actions{justify-content:center;margin-top:8px}
+@media(max-width:760px){#reflexoes.active,#contato.active{min-height:calc(100dvh - 116px)}#reflexoes .ideas-grid{padding-top:0;padding-bottom:0}#contato .contact-box{display:flex}}
+
+/* Aba Palestra: seção "Palestra em destaque" centralizada */
+.feature-stack{align-items:center;text-align:center}
+.feature-intro .feature-points{justify-content:center}
+.feature-stack .feature-panel h3,.feature-stack .feature-panel p,.feature-intro p{margin-left:auto;margin-right:auto}
+
+/* Aba Palestra: só a seção de destaque, ocupando a página, no fundo da aba Reflexões */
+#palestra.active{min-height:calc(100dvh - 82px);display:flex}
+#palestra .feature{flex:1;display:flex;align-items:center;background:#edf0e9}
+#palestra .feature-stack{width:100%}
+@media(max-width:760px){#palestra.active{min-height:calc(100dvh - 116px)}}
+#palestra .feature-panel{background:transparent}
+
+/* Verde de fundo mais claro e discreto (Palestra e Reflexões) */
+#palestra .feature,#reflexoes .ideas{background:radial-gradient(ellipse at center,#eef2eb 0%,#f5f7f2 45%,var(--paper) 85%)}
+
+/* Aba Contato: mesmos tamanhos de letra da aba Reflexões */
+#contato .contact-box h2{font:500 clamp(38px,5vw,56px)/1 var(--serif);margin:10px 0 18px}
+#contato .contact-box p{font-size:14px;max-width:520px}
