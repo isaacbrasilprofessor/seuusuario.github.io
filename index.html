@@ -65,17 +65,17 @@
 <!-- ============ CABEÇALHO ============ -->
 <header>
   <div class="nav">
-    <a class="brand" href="#palestra" data-tab="palestra">
+    <a class="brand" href="#sobre" data-tab="sobre">
       <!-- Para trocar a foto, substitua o arquivo assets/retrato-isaac.jpg (quadrada) -->
       <img src="assets/retrato-isaac.jpg" width="48" height="48" alt="Retrato profissional de Isaac Brasil">
       <span>Isaac Brasil<small>Professor · Pesquisador · Palestrante</small></span>
     </a>
     <nav aria-label="Navegação principal">
-      <button class="active" type="button" data-tab="palestra" aria-selected="true">Palestra</button>
+      <button class="active" type="button" data-tab="sobre" aria-selected="true">Sobre</button>
+      <button type="button" data-tab="palestra" aria-selected="false">Palestra</button>
       <button type="button" data-tab="oficina" aria-selected="false">Oficina</button>
-      <button type="button" data-tab="sobre" aria-selected="false">Sobre</button>
+      <button type="button" data-tab="escrita" aria-selected="false">Escrita</button>
       <button type="button" data-tab="contato" aria-selected="false">Contato</button>
-      <button type="button" data-tab="reflexoes" aria-selected="false">Reflexões</button>
     </nav>
   </div>
 </header>
@@ -84,12 +84,12 @@
 
   <!-- ============ ABA: PALESTRA ============ -->
   <!-- Foto de abertura: Ben Spray / Unsplash (Licença Unsplash) -->
-  <div class="tab-panel active produto" id="palestra" role="tabpanel">
+  <div class="tab-panel produto" id="palestra" role="tabpanel">
 
     <section class="p-hero p-hero-foto">
       <picture class="p-hero-bg">
         <source media="(max-width:760px)" srcset="assets/hero-palestra-mobile.webp">
-        <img src="assets/hero-palestra.webp" alt="" width="2000" height="1215" fetchpriority="high">
+        <img src="assets/hero-palestra.webp" alt="" width="2000" height="1215">
       </picture>
       <div class="wrap">
         <div class="eyebrow">Palestra para instituições de ensino superior</div>
@@ -268,22 +268,8 @@
     </section>
   </div>
 
-  <!-- ============ ABA: REFLEXÕES ============ -->
-  <div class="tab-panel" id="reflexoes" role="tabpanel">
-    <section class="section ideas">
-      <div class="wrap ideas-grid">
-        <div>
-          <div class="eyebrow">Textos e reflexões</div>
-          <h2>Vamos refletir juntos?</h2>
-          <p>Ideias sobre aprendizagem, educação, tecnologia e pensamento crítico. Um espaço para questionar respostas prontas e construir novas perspectivas.</p>
-          <a class="btn secondary" href="https://isaacbrasil.substack.com/" target="_blank" rel="noopener">Acessar o Substack</a>
-        </div>
-      </div>
-    </section>
-  </div>
-
   <!-- ============ ABA: SOBRE ============ -->
-  <div class="tab-panel" id="sobre" role="tabpanel">
+  <div class="tab-panel active" id="sobre" role="tabpanel">
     <section class="section wrap">
       <div class="section-head">
         <div>
@@ -304,6 +290,72 @@
           <div class="credential"><b>IFSC</b><span>Especialização</span></div>
           <div class="credential"><b>UNIVALI</b><span>Administração</span></div>
         </div>
+      </div>
+    </section>
+
+    <!-- Reflexões: textos no Substack, abaixo da apresentação -->
+    <section class="section ideas sobre-reflexoes" id="reflexoes">
+      <div class="wrap ideas-grid">
+        <div>
+          <div class="eyebrow">Textos e reflexões</div>
+          <h2>Vamos refletir juntos?</h2>
+          <p>Ideias sobre aprendizagem, educação, tecnologia e pensamento crítico. Um espaço para questionar respostas prontas e construir novas perspectivas.</p>
+          <a class="btn secondary" href="https://isaacbrasil.substack.com/" target="_blank" rel="noopener">Acessar o Substack</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ============ ABA: ESCRITA ============ -->
+  <!-- Os cartões entre os marcadores são gerados por scripts/atualizar_escrita.py
+       a partir do feed do Substack; não edite à mão. -->
+  <div class="tab-panel" id="escrita" role="tabpanel">
+    <section class="e-section">
+      <div class="wrap">
+        <div class="e-head">
+          <h2>Reflexões sobre aprendizagem, educação e pensamento crítico</h2>
+        </div>
+        <div class="e-grid">
+      <!-- ESCRITA:INICIO -->
+      <a class="e-card" href="https://isaacbrasil.substack.com/p/o-dia-em-que-todo-mundo-concordou" target="_blank" rel="noopener">
+        <div class="e-capa"><img src="https://substackcdn.com/image/fetch/$s_!wgGF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0b445a8-80b6-4a1e-a6f3-6f7cf3ce8f94_2400x1880.png" alt="" loading="lazy"></div>
+        <div class="e-corpo">
+          <time datetime="2026-12-03">3 de dezembro de 2026</time>
+          <h3>O dia em que todo mundo concordou com o pensamento crítico</h3>
+          <p>Você sabe explicar o que é pensamento crítico, ou só concorda com a expressão?</p>
+          <span class="e-ler">Ler no Substack</span>
+        </div>
+      </a>
+      <a class="e-card" href="https://isaacbrasil.substack.com/p/a-bolha-e-um-espaco-do-qual-participamos" target="_blank" rel="noopener">
+        <div class="e-capa"><img src="https://substackcdn.com/image/fetch/$s_!Zca4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f44478b-5497-44f4-bc24-a006b95c2004_2184x1620.png" alt="" loading="lazy"></div>
+        <div class="e-corpo">
+          <time datetime="2026-10-29">29 de outubro de 2026</time>
+          <h3>A bolha é um espaço do qual participamos</h3>
+          <p>Olá pessoal, começo esse texto com a seguinte ideia, simples de dizer, mas difícil de aceitar: a bolha não é um lugar onde estamos presos, é um espaço do qual participamos. Ela…</p>
+          <span class="e-ler">Ler no Substack</span>
+        </div>
+      </a>
+      <a class="e-card" href="https://isaacbrasil.substack.com/p/educacao-pensamento-critico-alunos" target="_blank" rel="noopener">
+        <div class="e-capa"><img src="https://substackcdn.com/image/fetch/$s_!wOKd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c5086d2-cb53-412e-897c-9164751d8eec_702x695.png" alt="" loading="lazy"></div>
+        <div class="e-corpo">
+          <time datetime="2026-09-28">28 de setembro de 2026</time>
+          <h3>Entre o claro e o escuro: aprendendo a olhar para além das certezas</h3>
+          <p>A partir das reflexões de Terezinha Rios, uma discussão sobre pensamento crítico, educação e os diferentes modos de enxergar e compreender nossos alunos.</p>
+          <span class="e-ler">Ler no Substack</span>
+        </div>
+      </a>
+      <a class="e-card" href="https://isaacbrasil.substack.com/p/quando-a-ia-entra-na-pratica" target="_blank" rel="noopener">
+        <div class="e-capa"><span class="e-capa-vazia" aria-hidden="true">“</span></div>
+        <div class="e-corpo">
+          <time datetime="2026-09-26">26 de setembro de 2026</time>
+          <h3>Quando a IA entra na prática</h3>
+          <p>O que estamos aprendendo e desaprendendo?</p>
+          <span class="e-ler">Ler no Substack</span>
+        </div>
+      </a>
+      <!-- ESCRITA:FIM -->
+        </div>
+        <div class="e-mais"><a class="btn secondary" href="https://isaacbrasil.substack.com/" target="_blank" rel="noopener">Ver todos e assinar</a></div>
       </div>
     </section>
   </div>
