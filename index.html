@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Isaac Brasil — Conhecimento para compreender e transformar</title>
-  <meta name="description" content="Isaac Brasil — professor, pesquisador e palestrante. Palestra e oficina para instituições de ensino superior sobre reflexão crítica, metacognição e uso intencional da inteligência artificial.">
+  <title>Isaac Brasil | Palestra e oficina sobre IA no ensino superior</title>
+  <meta name="description" content="Palestra e oficina para docentes do ensino superior sobre o uso intencional da inteligência artificial em sala de aula, com base em pesquisa de doutorado na FEA-USP.">
   <meta name="author" content="Isaac Brasil">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#fafaf8">
 
   <link rel="canonical" href="https://isaacbrasil.com.br/">
@@ -15,14 +16,18 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Isaac Brasil">
-  <meta property="og:title" content="Isaac Brasil — Conhecimento para compreender e transformar">
-  <meta property="og:description" content="Professor, pesquisador e palestrante. Reflexão crítica, metacognição e aprendizagem na era da inteligência artificial.">
+  <meta property="og:title" content="Isaac Brasil | Palestra e oficina sobre IA no ensino superior">
+  <meta property="og:description" content="Ajudo docentes e instituições de ensino superior a usar a inteligência artificial com intenção, para que ela faça o estudante pensar, e não pensar por ele.">
   <meta property="og:image" content="https://isaacbrasil.com.br/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Isaac Brasil — professor, pesquisador e palestrante">
+  <meta property="og:image:alt" content="Isaac Brasil, professor e pesquisador: palestra e oficina sobre IA no ensino superior">
   <meta property="og:url" content="https://isaacbrasil.com.br/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Isaac Brasil | Palestra e oficina sobre IA no ensino superior">
+  <meta name="twitter:description" content="Ajudo docentes e instituições de ensino superior a usar a inteligência artificial com intenção, para que ela faça o estudante pensar, e não pensar por ele.">
+  <meta name="twitter:image" content="https://isaacbrasil.com.br/assets/og-image.png">
 
   <!-- Favicon: foto de Isaac (gerada a partir de assets/retrato-isaac.jpg) -->
   <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -39,22 +44,57 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Isaac Brasil",
-    "url": "https://isaacbrasil.com.br/",
-    "image": "https://isaacbrasil.com.br/assets/retrato-isaac.jpg",
-    "jobTitle": "Professor, pesquisador e palestrante",
-    "alumniOf": [
-      { "@type": "CollegeOrUniversity", "name": "Universidade do Vale do Itajaí (UNIVALI)" },
-      { "@type": "CollegeOrUniversity", "name": "Universidade do Estado de Santa Catarina (UDESC)" },
-      { "@type": "EducationalOrganization", "name": "Instituto Federal de Santa Catarina (IFSC)" }
-    ],
-    "affiliation": { "@type": "CollegeOrUniversity", "name": "Universidade de São Paulo — FEA-USP" },
-    "knowsAbout": ["Reflexão crítica", "Metacognição", "Inteligência Artificial Generativa na Educação", "Aprendizagem", "Design Instrucional"],
-    "sameAs": [
-      "https://lattes.cnpq.br/2760966888054391",
-      "https://www.linkedin.com/in/isaacbrasil/",
-      "https://isaacbrasil.substack.com/"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://isaacbrasil.com.br/#site",
+        "url": "https://isaacbrasil.com.br/",
+        "name": "Isaac Brasil",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://isaacbrasil.com.br/#isaac" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://isaacbrasil.com.br/#isaac",
+        "name": "Isaac Brasil",
+        "url": "https://isaacbrasil.com.br/",
+        "image": "https://isaacbrasil.com.br/assets/retrato-isaac.jpg",
+        "jobTitle": "Professor, pesquisador e palestrante",
+        "description": "Professor e pesquisador em educação e inteligência artificial. Doutorando em Administração na FEA-USP.",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Universidade do Vale do Itajaí (UNIVALI)" },
+          { "@type": "CollegeOrUniversity", "name": "Universidade do Estado de Santa Catarina (UDESC)" },
+          { "@type": "EducationalOrganization", "name": "Instituto Federal de Santa Catarina (IFSC)" }
+        ],
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "Faculdade de Economia, Administração, Contabilidade e Atuária da Universidade de São Paulo (FEA-USP)" },
+        "knowsAbout": ["Inteligência artificial na educação", "Ensino superior", "Formação docente", "Pensamento crítico", "Reflexão crítica", "Metacognição", "Design instrucional"],
+        "sameAs": [
+          "https://lattes.cnpq.br/2760966888054391",
+          "https://www.linkedin.com/in/isaacbrasil/",
+          "https://www.instagram.com/isaacbrasil.br/",
+          "https://isaacbrasil.substack.com/"
+        ]
+      },
+      {
+        "@type": "Service",
+        "name": "Palestra Pensar antes de delegar",
+        "serviceType": "Palestra",
+        "description": "O sentido de ensinar na era da inteligência artificial. Palestra para docentes, coordenações e gestão acadêmica de instituições de ensino superior.",
+        "url": "https://isaacbrasil.com.br/#palestra",
+        "provider": { "@id": "https://isaacbrasil.com.br/#isaac" },
+        "areaServed": { "@type": "Country", "name": "Brasil" },
+        "audience": { "@type": "Audience", "audienceType": "Docentes e gestores do ensino superior" }
+      },
+      {
+        "@type": "Service",
+        "name": "Oficina IA com intenção em sala de aula",
+        "serviceType": "Oficina para docentes",
+        "description": "Oficina prática em que cada docente desenha uma aula em que a inteligência artificial faz o estudante pensar, e não pensar por ele.",
+        "url": "https://isaacbrasil.com.br/#oficina",
+        "provider": { "@id": "https://isaacbrasil.com.br/#isaac" },
+        "areaServed": { "@type": "Country", "name": "Brasil" },
+        "audience": { "@type": "Audience", "audienceType": "Docentes e coordenadores do ensino superior" }
+      }
     ]
   }
   </script>
@@ -267,7 +307,7 @@
     <section class="section wrap">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Sobre</div>
+          <h1 class="eyebrow">Isaac Brasil · Professor, pesquisador e palestrante</h1>
           <h2>Uma trajetória entre gestão,<br>educação e pesquisa.</h2>
         </div>
       </div>
@@ -415,8 +455,16 @@
 
   tabs.forEach(el => el.addEventListener('click', e => {
     if (el.tagName === 'A' && el.dataset.tab) e.preventDefault();
-    if (el.dataset.tab) activate(el.dataset.tab);
+    if (el.dataset.tab) {
+      activate(el.dataset.tab);
+      // Endereço próprio para cada aba (ex.: isaacbrasil.com.br/#oficina)
+      history.replaceState(null, '', el.dataset.tab === 'sobre' ? location.pathname : '#' + el.dataset.tab);
+    }
   }));
+
+  // Abre a aba indicada no endereço, para links compartilhados
+  const inicial = location.hash.slice(1);
+  if (inicial && document.getElementById(inicial)?.classList.contains('tab-panel')) activate(inicial);
 
   // Ano do rodapé sempre atualizado
   document.getElementById('ano').textContent = new Date().getFullYear();

@@ -298,3 +298,6 @@ footer{height:auto}
 .p-bloco .p-gains{grid-template-columns:1fr;gap:0;margin-top:12px}
 .p-bloco .p-gains li:last-child{padding-bottom:10px}
 @media(max-width:960px){.p-trio{grid-template-columns:1fr;gap:16px}}
+
+/* Título principal (h1) da aba Sobre com a aparência de rótulo pequeno */
+h1.eyebrow{font-family:var(--sans);font-size:10px;line-height:1.65;letter-spacing:.17em;margin:0;max-width:none}
