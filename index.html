@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Isaac Brasil | Palestra e oficina sobre IA no ensino superior</title>
+  <title>Isaac Brasil | Professor e pesquisador em IA e educação</title>
   <meta name="description" content="Palestra e oficina para docentes do ensino superior sobre o uso intencional da inteligência artificial em sala de aula, com base em pesquisa de doutorado na FEA-USP.">
   <meta name="author" content="Isaac Brasil">
   <meta name="robots" content="index, follow, max-image-preview:large">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Isaac Brasil">
-  <meta property="og:title" content="Isaac Brasil | Palestra e oficina sobre IA no ensino superior">
+  <meta property="og:title" content="Isaac Brasil | Professor e pesquisador em IA e educação">
   <meta property="og:description" content="Ajudo docentes e instituições de ensino superior a usar a inteligência artificial com intenção, para que ela faça o estudante pensar, e não pensar por ele.">
   <meta property="og:image" content="https://isaacbrasil.com.br/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -25,7 +25,7 @@
   <meta property="og:image:alt" content="Isaac Brasil, professor e pesquisador: palestra e oficina sobre IA no ensino superior">
   <meta property="og:url" content="https://isaacbrasil.com.br/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Isaac Brasil | Palestra e oficina sobre IA no ensino superior">
+  <meta name="twitter:title" content="Isaac Brasil | Professor e pesquisador em IA e educação">
   <meta name="twitter:description" content="Ajudo docentes e instituições de ensino superior a usar a inteligência artificial com intenção, para que ela faça o estudante pensar, e não pensar por ele.">
   <meta name="twitter:image" content="https://isaacbrasil.com.br/assets/og-image.png">
 
@@ -80,7 +80,7 @@
         "name": "Palestra Pensar antes de delegar",
         "serviceType": "Palestra",
         "description": "O sentido de ensinar na era da inteligência artificial. Palestra para docentes, coordenações e gestão acadêmica de instituições de ensino superior.",
-        "url": "https://isaacbrasil.com.br/#palestra",
+        "url": "https://isaacbrasil.com.br/palestra/",
         "provider": { "@id": "https://isaacbrasil.com.br/#isaac" },
         "areaServed": { "@type": "Country", "name": "Brasil" },
         "audience": { "@type": "Audience", "audienceType": "Docentes e gestores do ensino superior" }
@@ -90,7 +90,7 @@
         "name": "Oficina IA com intenção em sala de aula",
         "serviceType": "Oficina para docentes",
         "description": "Oficina prática em que cada docente desenha uma aula em que a inteligência artificial faz o estudante pensar, e não pensar por ele.",
-        "url": "https://isaacbrasil.com.br/#oficina",
+        "url": "https://isaacbrasil.com.br/oficina/",
         "provider": { "@id": "https://isaacbrasil.com.br/#isaac" },
         "areaServed": { "@type": "Country", "name": "Brasil" },
         "audience": { "@type": "Audience", "audienceType": "Docentes e coordenadores do ensino superior" }
@@ -102,7 +102,9 @@
 </head>
 <body>
 
-<!-- ============ CABEÇALHO ============ -->
+<!-- ============ CABEÇALHO ============
+     O cabeçalho e o rodapé se repetem em index.html, palestra/ e oficina/.
+     Ao mudar um deles, mude nos três arquivos. -->
 <header>
   <div class="nav">
     <a class="brand" href="#sobre" data-tab="sobre">
@@ -111,196 +113,16 @@
       <span>Isaac Brasil<small>Professor · Pesquisador · Palestrante</small></span>
     </a>
     <nav aria-label="Navegação principal">
-      <button class="active" type="button" data-tab="sobre" aria-selected="true">Sobre</button>
-      <button type="button" data-tab="palestra" aria-selected="false">Palestra</button>
-      <button type="button" data-tab="oficina" aria-selected="false">Oficina</button>
-      <button type="button" data-tab="escrita" aria-selected="false">Escrita</button>
-      <button type="button" data-tab="contato" aria-selected="false">Contato</button>
+      <a href="#sobre" data-tab="sobre" class="active" aria-current="page">Sobre</a>
+      <a href="palestra/">Palestra</a>
+      <a href="oficina/">Oficina</a>
+      <a href="#escrita" data-tab="escrita">Escrita</a>
+      <a href="#contato" data-tab="contato">Contato</a>
     </nav>
   </div>
 </header>
 
 <main id="conteudo">
-
-  <!-- ============ ABA: PALESTRA ============ -->
-  <!-- Foto de abertura: Ben Spray / Unsplash (Licença Unsplash) -->
-  <div class="tab-panel produto" id="palestra" role="tabpanel">
-
-    <section class="p-hero p-hero-foto">
-      <picture class="p-hero-bg">
-        <source media="(max-width:760px)" srcset="assets/hero-palestra-mobile.webp">
-        <img src="assets/hero-palestra.webp" alt="" width="2000" height="1215">
-      </picture>
-      <div class="wrap">
-        <div class="eyebrow">Palestra para instituições de ensino superior</div>
-        <h2>Pensar antes de delegar</h2>
-        <p class="p-sub">O sentido de ensinar na era da inteligência artificial</p>
-        <p class="p-cred">Baseada em pesquisa de doutorado · FEA-USP</p>
-      </div>
-    </section>
-
-    <section class="p-resumo-wrap">
-      <div class="wrap">
-        <div class="p-resumo">
-          <div><span>O que é</span><p>Uma palestra que provoca os docentes a reverem o sentido de ensinar quando a IA responde tudo.</p></div>
-          <div><span>Para quem</span><p>Docentes, coordenações e gestão acadêmica.</p><small>60 a 120 min · presencial ou online · sem limite de participantes</small></div>
-          <div><span>O que a instituição ganha</span><p>Uma equipe alinhada, com base pedagógica para decidir como usar a IA.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap p-narrow">
-        <h3>Seus estudantes já usam IA. Quem está pensando?</h3>
-        <p>Alguns docentes proíbem, outros liberam, e trabalhos e provas já não mostram com clareza o que o estudante sabe. Em exames de escolas de negócios, o acesso à IA fez estudantes de baixo desempenho melhorarem copiando a resposta e os de alto desempenho piorarem: a prova deixou de mostrar quem analisou o problema.</p>
-        <p class="p-fonte">Bergenholtz (2026), Academy of Management Learning &amp; Education.</p>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap">
-        <h3>O que sua equipe vai viver</h3>
-        <div class="p-cards">
-          <article class="p-card"><h4>Ensinar a perguntar</h4><p>Por que a pergunta vale mais quando a resposta é instantânea.</p></article>
-          <article class="p-card"><h4>Refletir de verdade</h4><p>Revisar um texto não é o mesmo que rever uma crença.</p></article>
-          <article class="p-card"><h4>Quanto confiar na IA</h4><p>Decidir quando delegar, quando conferir e quando recusar.</p></article>
-          <article class="p-card"><h4>Os dois erros a evitar</h4><p>Confiar cegamente e rejeitar sem examinar.</p></article>
-          <article class="p-card"><h4>O novo papel do docente</h4><p>De quem tem a resposta a quem faz a boa pergunta.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap">
-        <h3>O que fica para a instituição</h3>
-        <ul class="p-gains p-gains-2">
-          <li><b>Equipe alinhada</b>Uma linguagem comum sobre IA entre docentes e gestão.</li>
-          <li><b>Fim do impasse "proibir ou liberar"</b>A conversa passa a ser sobre como desenhar as atividades.</li>
-          <li><b>Docentes seguros e com sentido</b>A IA deixa de ser vista como ameaça ao papel do professor.</li>
-          <li><b>Política de IA com fundamento</b>Base pedagógica para as regras de IA da instituição.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="p-cta">
-      <div class="wrap p-narrow">
-        <h3>Vamos levar esta conversa para sua instituição?</h3>
-        <p>Em uma conversa de 20 minutos, alinhamos data, formato e o perfil do seu corpo docente.</p>
-        <div class="actions p-actions">
-          <a class="btn" href="https://wa.me/5511917528244?text=Ol%C3%A1%2C%20Isaac!%20Vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20conversa%20sobre%20a%20palestra%20%22Pensar%20antes%20de%20delegar%22." target="_blank" rel="noopener">Agendar conversa de 20 min</a>
-          <a class="btn secondary" href="#oficina" data-tab="oficina">Conhecer a oficina</a>
-        </div>
-        <p class="p-small">Sem compromisso, pelo WhatsApp.</p>
-        <p class="p-cred-final">Conteúdo baseado em pesquisa de doutorado na FEA-USP, que analisou 58 estudos de intervenção com IA generativa no ensino superior. <a href="#sobre" data-tab="sobre">Quem conduz</a></p>
-      </div>
-    </section>
-  </div>
-
-  <!-- ============ ABA: OFICINA ============ -->
-  <!-- Foto de abertura: UX Indonesia / Unsplash (Licença Unsplash) -->
-  <div class="tab-panel produto" id="oficina" role="tabpanel">
-
-    <section class="p-hero p-hero-foto">
-      <picture class="p-hero-bg">
-        <source media="(max-width:760px)" srcset="assets/hero-oficina-mobile.webp">
-        <img src="assets/hero-oficina.webp" alt="" width="2000" height="1333" loading="lazy">
-      </picture>
-      <div class="wrap">
-        <div class="eyebrow">Oficina prática para docentes do ensino superior</div>
-        <h2>IA com intenção em sala de aula</h2>
-        <p class="p-sub">Cada docente sai com uma aula pronta</p>
-        <p class="p-cred">Método desenvolvido em pesquisa de doutorado · FEA-USP</p>
-      </div>
-    </section>
-
-    <section class="p-resumo-wrap">
-      <div class="wrap">
-        <div class="p-resumo">
-          <div><span>O que é</span><p>Uma oficina mão na massa para desenhar aulas em que a IA faz o estudante pensar, e não pensar por ele.</p></div>
-          <div><span>Para quem</span><p>Docentes e coordenadores de cursos de qualquer área.</p><small>4 horas (ou 2 × 2 h) · até 35 por turma · presencial ou online</small></div>
-          <div><span>O que a instituição ganha</span><p>Atividades prontas e testadas, e um método comum para usar a IA com intenção.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap p-narrow">
-        <h3>Regras sobre IA não chegam sozinhas à sala de aula</h3>
-        <p>A instituição pode ter uma política de IA, mas o docente continua sozinho na hora de planejar. É no desenho da atividade que a IA vira atalho ou ferramenta de aprendizagem.</p>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap">
-        <h3>Como funciona</h3>
-        <ol class="p-steps">
-          <li><span>1</span><h4>Vivem</h4><p>Os docentes passam por uma atividade com IA no lugar dos estudantes.</p></li>
-          <li><span>2</span><h4>Entendem</h4><p>Conhecem um método para planejar aulas em que a IA faz o estudante pensar.</p></li>
-          <li><span>3</span><h4>Desenham</h4><p>Criam a própria atividade, testam os comandos na IA e recebem a crítica dos colegas.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap">
-        <h3>O que fica depois da oficina</h3>
-        <div class="p-trio">
-          <div class="p-bloco">
-            <h4>Para a instituição</h4>
-            <ul class="p-gains">
-              <li><b>Política de IA na prática</b>As orientações chegam ao planejamento das aulas.</li>
-              <li><b>Banco de atividades próprio</b>Aulas criadas pelo corpo docente, para ampliar e compartilhar.</li>
-              <li><b>Critérios comuns</b>Uma referência para a coordenação acompanhar o uso da IA.</li>
-              <li><b>Prevenção em vez de vigilância</b>Atividades bem desenhadas reduzem trabalhos e TCCs feitos pela IA.</li>
-            </ul>
-          </div>
-          <div class="p-bloco">
-            <h4>Para os docentes</h4>
-            <ul class="p-gains">
-              <li><b>Atividade pronta</b>Uma aula completa, para uma turma e um conteúdo reais.</li>
-              <li><b>Comandos testados</b>Prompts que fazem a IA perguntar, em vez de responder.</li>
-              <li><b>Rubrica de reflexão</b>Critérios para avaliar o pensamento do estudante, e não só o produto.</li>
-              <li><b>Checklist de riscos</b>Os sinais de que a IA está pensando pelo estudante.</li>
-            </ul>
-          </div>
-          <div class="p-bloco">
-            <h4>Para os alunos</h4>
-            <ul class="p-gains">
-              <li><b>A IA como parceira de pensamento</b>Atividades em que a IA provoca perguntas, em vez de entregar respostas.</li>
-              <li><b>Raciocínio visível</b>O estudante registra como chegou às suas conclusões.</li>
-              <li><b>Uso crítico da IA</b>Saber quando confiar, quando conferir e quando recusar o que a IA diz.</li>
-              <li><b>Avaliação mais justa</b>O que conta é o pensamento do estudante, e não só o texto entregue.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="p-section">
-      <div class="wrap p-narrow">
-        <h3>Perguntas frequentes</h3>
-        <div class="p-faq">
-          <details><summary>Já fizemos um curso de IA. Qual é a diferença?</summary><p>Esta oficina não ensina a usar ferramentas, que mudam todo mês. Ensina a desenhar aulas em que qualquer ferramenta de IA fica a serviço do pensamento do estudante.</p></details>
-          <details><summary>Ajuda com trabalhos e TCCs feitos pela IA?</summary><p>Ajuda a prevenir. Em vez de tentar detectar a cópia depois, a atividade é desenhada para que o estudante pense antes, confira, reescreva com a própria voz e declare como usou a IA.</p></details>
-          <details><summary>E se os docentes resistem à IA?</summary><p>A oficina parte das dúvidas e resistências da equipe. A oficina trata como risco tanto a confiança cega quanto a rejeição sem exame, e não exige entusiasmo para funcionar.</p></details>
-          <details><summary>A oficina tem base em pesquisa?</summary><p>Sim. O método vem de uma pesquisa de doutorado em andamento na FEA-USP, que analisou estudos sobre o uso da IA generativa no ensino superior. A instituição trabalha com uma proposta fundamentada em evidências.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <section class="p-cta">
-      <div class="wrap p-narrow">
-        <h3>Seu corpo docente pronto para usar a IA com intenção</h3>
-        <p>Em uma conversa de 20 minutos, alinhamos data, formato e as áreas dos seus cursos.</p>
-        <div class="actions p-actions">
-          <a class="btn" href="https://wa.me/5511917528244?text=Ol%C3%A1%2C%20Isaac!%20Vi%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20conversa%20sobre%20a%20oficina%20%22IA%20com%20inten%C3%A7%C3%A3o%20em%20sala%20de%20aula%22." target="_blank" rel="noopener">Agendar conversa de 20 min</a>
-          <a class="btn secondary" href="#palestra" data-tab="palestra">Conhecer a palestra</a>
-        </div>
-        <p class="p-small">Sem compromisso, pelo WhatsApp.</p>
-        <p class="p-cred-final"><b>Trilha completa:</b> palestra + oficina + devolutiva 30 dias depois, com a análise das evidências das turmas. Para a oficina, basta um dispositivo com internet por dupla.</p>
-      </div>
-    </section>
-  </div>
 
   <!-- ============ ABA: SOBRE ============ -->
   <div class="tab-panel active" id="sobre" role="tabpanel">
@@ -446,10 +268,10 @@
       p.classList.toggle('active', on);
     });
     window.scrollTo(0, 0);
-    document.querySelectorAll('nav button[data-tab]').forEach(b => {
+    document.querySelectorAll('header nav [data-tab]').forEach(b => {
       const on = b.dataset.tab === name;
       b.classList.toggle('active', on);
-      b.setAttribute('aria-selected', String(on));
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
   }
 
@@ -464,6 +286,8 @@
 
   // Abre a aba indicada no endereço, para links compartilhados
   const inicial = location.hash.slice(1);
+  // Links antigos (#palestra, #oficina) vão para as páginas próprias
+  if (inicial === 'palestra' || inicial === 'oficina') location.replace(inicial + '/');
   if (inicial && document.getElementById(inicial)?.classList.contains('tab-panel')) activate(inicial);
 
   // Ano do rodapé sempre atualizado

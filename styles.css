@@ -301,3 +301,13 @@ footer{height:auto}
 
 /* Título principal (h1) da aba Sobre com a aparência de rótulo pequeno */
 h1.eyebrow{font-family:var(--sans);font-size:10px;line-height:1.65;letter-spacing:.17em;margin:0;max-width:none}
+
+/* Menu com links (páginas próprias para Palestra e Oficina) */
+header nav a{font:500 12px var(--sans);color:inherit;padding:9px 18px;border-radius:999px;transition:background .2s,color .2s;white-space:nowrap}
+header nav a:hover{background:var(--sage);color:var(--teal-dark)}
+header nav a.active{background:var(--teal);color:#fff}
+header nav a:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+@media(max-width:760px){header nav a{padding:8px 9px;font-size:11px}}
+/* Título principal das páginas Palestra e Oficina (h1 com a aparência anterior) */
+.p-hero h1.p-titulo{font:500 clamp(40px,5.4vw,64px)/1.02 var(--serif);letter-spacing:-.035em;color:var(--ink);margin:6px 0 10px;max-width:none}
+.p-hero-foto h1.p-titulo{color:#fff;font-size:clamp(44px,6vw,76px)}
