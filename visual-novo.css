@@ -1,0 +1,202 @@
+/* =========================================================
+   VISUAL NOVO (versão final aprovada no teste)
+   Vale para as páginas com <body class="v2">: Palestra e Oficina.
+   - Página branca, blocos em branco gelo, chamada final em sálvia claro
+   - Comercial = Inter pesada · Autoral = Newsreader itálica em argila
+   - Foto do topo em preto e branco claro, cabeçalho transparente sobre ela
+   - Ao rolar, cabeçalho branco igual à página; rodapé em gelo
+   Só cores da identidade: ink #34413e, teal #4c6763, teal-dark #3b5450,
+   sálvia #7b9086, sálvia claro #e6eae6, argila #aa8374, pêssego #f0c9b5
+   ========================================================= */
+:root{--peach:#f0c9b5;--stage:#7b9086;--gelo:#f6f8f7;--borda-gelo:#e6eae6;--texto:#3a4643}
+
+/* ---------- Página ---------- */
+body.v2,body.v2 main,.v2 .produto{background:#fff}
+
+/* ---------- Cabeçalho: transparente sobre a foto ---------- */
+body.v2 header{position:fixed;top:0;left:0;right:0;z-index:20;background:transparent;border-bottom:0;transition:background .3s}
+body.v2 header .brand,body.v2 header .brand small{color:#fff}
+body.v2 header .brand small{opacity:.8}
+body.v2 header .brand img{border-color:rgba(255,255,255,.6)}
+body.v2 header nav{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28);backdrop-filter:blur(6px);color:#fff}
+body.v2 header nav a:hover{background:rgba(255,255,255,.2);color:#fff}
+body.v2 header nav a.active{background:#fff;color:var(--teal-dark)}
+/* ao rolar (classe colocada pelo script): branco igual à página */
+body.v2 header.solido{background:#fff}
+body.v2 header.solido .brand{color:var(--teal-dark)}
+body.v2 header.solido .brand small{color:var(--muted);opacity:1}
+body.v2 header.solido .brand img{border-color:var(--sage)}
+body.v2 header.solido nav{background:#fff;border-color:var(--borda-gelo);backdrop-filter:none;color:#53605a}
+body.v2 header.solido nav a:hover{background:var(--gelo);color:var(--teal-dark)}
+body.v2 header.solido nav a.active{background:var(--teal);color:#fff}
+
+/* ---------- Rodapé em gelo ---------- */
+body.v2 footer{background:var(--gelo);border-top:0}
+body.v2 .footer-links .f-ico,body.v2 .footer-links .f-pill{background:#fff;color:var(--teal-dark)}
+body.v2 .footer-links .f-ico:hover,body.v2 .footer-links .f-pill:hover{background:var(--teal);color:#fff}
+
+/* ---------- Abertura com foto ---------- */
+.v2 .p-hero-foto{padding-top:178px;background:#5a605e}
+.v2 .p-hero-bg img{filter:grayscale(1) contrast(.95) brightness(1.08);opacity:1;mix-blend-mode:normal}
+.v2 .p-hero-foto::after{background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(30,36,34,.50) 0%,rgba(30,36,34,.30) 60%,rgba(30,36,34,.12) 100%)}
+.v2 .p-hero-foto .wrap{text-shadow:0 2px 20px rgba(0,0,0,.45)}
+.v2 .p-hero-foto .eyebrow{font-size:12px;letter-spacing:.18em;color:#fff}
+.v2 .p-hero h1.p-titulo{font:800 clamp(48px,6.4vw,88px)/.98 var(--sans);letter-spacing:-.045em;color:#fff;margin:14px 0 18px}
+.v2 .p-sub{font:italic 500 clamp(24px,2.8vw,32px)/1.3 var(--serif);color:#fff}
+.v2 .p-sub em{font-style:italic;color:var(--peach)}
+.v2 .p-cred{font-size:13px;color:#fff}
+
+/* ---------- Resumo ---------- */
+.v2 .p-resumo{background:var(--gelo);border:1px solid var(--borda-gelo);border-radius:20px;box-shadow:0 24px 60px rgba(52,65,62,.08)}
+.v2 .p-resumo>div{padding:30px 32px}
+.v2 .p-resumo>div+div{border-left:1px solid #dfe5e2}
+.v2 .p-resumo span{font-size:12px;letter-spacing:.14em}
+.v2 .p-resumo p{font:600 19px/1.45 var(--sans);color:var(--ink);letter-spacing:-.01em}
+.v2 .p-resumo small{font-size:13px}
+
+/* ---------- Títulos e texto ---------- */
+.v2 .p-section h3,.v2 .p-cta h3{font:800 clamp(32px,3.6vw,46px)/1.08 var(--sans);letter-spacing:-.035em;color:var(--ink)}
+.v2 h3 em{font:italic 500 1.08em var(--serif);letter-spacing:-.01em;color:var(--clay)}
+.v2 .eyebrow-sec{display:block;font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.v2 .p-section p{font-size:18px;line-height:1.75;color:var(--texto)}
+.v2 .p-fonte{font-size:13px!important}
+
+/* ---------- Cartões (Palestra) ---------- */
+.v2 .p-cards{gap:18px;margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.v2 .p-card{background:var(--gelo);border:0;border-radius:18px;padding:26px 24px 28px;transition:background .2s,transform .2s}
+.v2 .p-card:hover{background:var(--borda-gelo);transform:translateY(-3px)}
+.v2 .p-card::before{content:attr(data-n);display:block;font:700 13px var(--sans);letter-spacing:.1em;color:var(--clay);margin-bottom:18px}
+.v2 .p-card h4{font:700 20px/1.2 var(--sans);letter-spacing:-.02em;color:var(--ink);margin:0 0 10px}
+.v2 .p-card p{font-size:15px;line-height:1.6;color:var(--texto)}
+
+/* ---------- Passos (Oficina) ---------- */
+.v2 .p-steps{gap:18px;margin-top:12px}
+.v2 .p-steps li{background:var(--gelo);border:0;border-radius:18px;padding:28px 26px 30px}
+.v2 .p-steps span{width:auto;height:auto;background:none;border-radius:0;color:var(--clay);font:700 13px var(--sans);letter-spacing:.1em}
+.v2 .p-steps span::before{content:"0"}
+.v2 .p-steps h4{font:700 22px/1.2 var(--sans);letter-spacing:-.02em;color:var(--ink);margin:16px 0 10px}
+.v2 .p-steps p{font-size:16px;line-height:1.6}
+
+/* ---------- Ganhos com check ---------- */
+.v2 .p-gains{gap:16px;margin-top:12px}
+.v2 .p-gains li{background:var(--gelo);border:0;border-radius:18px;padding:24px 26px 24px 70px;font-size:16px;line-height:1.6;color:var(--texto)}
+.v2 .p-gains li::before{left:26px;top:26px;width:26px;height:26px;border:0;border-radius:50%;background:var(--stage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/15px no-repeat}
+.v2 .p-gains b{font:700 18px var(--sans);letter-spacing:-.01em;color:var(--ink);margin-bottom:4px}
+
+/* Três colunas da Oficina: o bloco é gelo, os itens ficam dentro dele */
+.v2 .p-trio{gap:18px;margin-top:12px}
+.v2 .p-bloco{background:var(--gelo);border:0;border-radius:20px;padding:30px 28px 16px}
+.v2 .p-bloco h4{font:700 12px var(--sans);letter-spacing:.16em;color:var(--teal);margin:0 0 8px}
+.v2 .p-bloco .p-gains{gap:0}
+.v2 .p-bloco .p-gains li{background:transparent;border-radius:0;border-top:1px solid #dfe5e2;padding:18px 0 18px 40px;font-size:15px}
+.v2 .p-bloco .p-gains li::before{left:0;top:21px;width:22px;height:22px;background-size:13px}
+.v2 .p-bloco .p-gains b{font-size:16px}
+
+/* ---------- Perguntas frequentes ---------- */
+.v2 .p-faq{border-top:1px solid var(--borda-gelo);margin-top:12px}
+.v2 .p-faq details{border-bottom:1px solid var(--borda-gelo);padding:22px 0}
+.v2 .p-faq summary{font:700 18px/1.4 var(--sans);letter-spacing:-.01em;color:var(--ink)}
+.v2 .p-faq summary::after{color:var(--clay);font-size:26px}
+.v2 .p-faq p{font-size:16px}
+
+/* ---------- Chamada final: bloco sálvia claro ---------- */
+.v2 .p-cta{margin-top:100px;padding:0 0 100px;border-top:0;background:transparent}
+.v2 .p-cta .wrap{max-width:var(--max)}
+.v2 .p-cta-box{background:var(--borda-gelo);color:var(--ink);border-radius:28px;padding:72px 48px;text-align:center}
+.v2 .p-cta-box h3{color:var(--ink);max-width:760px;margin-left:auto;margin-right:auto}
+.v2 .p-cta-box p{color:var(--texto);font-size:18px}
+.v2 .p-cta-box .btn{background:var(--teal);border-color:var(--teal);color:#fff;padding:15px 28px;font-size:14px}
+.v2 .p-cta-box .btn:hover{background:var(--teal-dark);border-color:var(--teal-dark)}
+.v2 .p-cta-box .btn.secondary{background:transparent;border-color:var(--teal);color:var(--teal-dark)}
+.v2 .p-cta-box .btn.secondary:hover{background:#fff}
+.v2 .p-cta-box .p-small,.v2 .p-cred-final{color:var(--muted)!important;font-size:14px!important}
+.v2 .p-cred-final a{color:var(--teal-dark)}
+.v2 .p-cred-final b{color:var(--ink)}
+
+/* ---------- Celular ---------- */
+@media(max-width:760px){
+  .v2 .p-hero-foto{padding-top:180px}
+  .v2 .p-section p{font-size:16px}
+  .v2 .p-resumo>div+div{border-left:0;border-top:1px solid #dfe5e2}
+  .v2 .p-cta-box{padding:48px 24px;border-radius:22px}
+  .v2 .p-gains li{padding-left:64px}
+  .v2 .p-bloco .p-gains li{padding-left:40px}
+}
+
+/* =========================================================
+   Páginas sem foto no topo (Sobre, Escrita, Contato, Práticas)
+   <body class="v2 plano"> e <header class="solido">: cabeçalho branco desde o início
+   ========================================================= */
+body.v2.plano header{position:sticky;top:0}
+
+/* Títulos de seção (sans pesada + parte autoral em serifa itálica argila) */
+.v2 .section-head h2,.v2 .ideas h2,.v2 .e-head h2,.v2 .contact-box h2{font:800 clamp(34px,4.4vw,54px)/1.06 var(--sans);letter-spacing:-.04em;color:var(--ink)}
+.v2 .section-head h2 em,.v2 .ideas h2 em,.v2 .e-head h2 em,.v2 .contact-box h2 em{font:italic 500 1.06em var(--serif);letter-spacing:-.01em;color:var(--clay)}
+.v2 .eyebrow,.v2 h1.eyebrow{font-size:12px;letter-spacing:.16em;color:var(--teal)}
+
+/* ---------- Sobre ---------- */
+.v2 #sobre .about-text p{font-size:17px;line-height:1.8;color:var(--texto)}
+.v2 #sobre .about-text .lead{font:italic 500 clamp(24px,2.4vw,28px)/1.4 var(--serif);color:var(--teal-dark)}
+.v2 #sobre .credentials{background:var(--gelo);border-radius:20px;padding:6px 28px}
+.v2 #sobre .credential{border-bottom:1px solid #dfe5e2}
+.v2 #sobre .credential:last-child{border-bottom:0}
+.v2 #sobre .credential b{font:700 22px var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.v2 #sobre .credential span{font-size:12px;letter-spacing:.08em}
+.v2 #sobre .sobre-reflexoes{background:transparent;border-top:0;padding-top:24px}
+.v2 #sobre .sobre-reflexoes .ideas-grid{background:var(--gelo);border-radius:28px;padding:64px 40px}
+.v2 #sobre .sobre-reflexoes p{font-size:17px;color:var(--texto)}
+
+/* ---------- Escrita ---------- */
+.v2 .e-head h2{font-size:clamp(32px,4.2vw,50px);line-height:1.08}
+.v2 .e-card{background:var(--gelo);border:0;border-radius:20px}
+.v2 .e-card:hover{background:var(--borda-gelo);box-shadow:none;transform:translateY(-3px)}
+.v2 .e-capa{background:#fff;border-bottom:0;margin:10px 10px 0;border-radius:14px}
+.v2 .e-capa:has(.e-capa-vazia){background:#fff}
+.v2 .e-capa-vazia{color:var(--clay)}
+.v2 .e-corpo time{font-size:11px}
+.v2 .e-corpo h3{font:500 23px/1.2 var(--serif)}
+.v2 .e-corpo p{font-size:15px;color:var(--texto)}
+.v2 .e-ler{font-size:13px;color:var(--teal-dark)}
+
+/* ---------- Contato ---------- */
+.v2 .contact-box{background:var(--gelo);border-radius:28px;padding:56px 52px}
+.v2 .contact-box p{font-size:17px;color:var(--texto)}
+
+/* ---------- Botões no padrão novo ---------- */
+.v2 .btn{padding:14px 26px;font-size:14px}
+.v2 .btn.secondary{border-color:var(--teal);color:var(--teal-dark)}
+.v2 .btn.secondary:hover{background:var(--teal);color:#fff}
+
+/* ---------- Práticas ---------- */
+.v2 .pt-hero{padding-top:56px}
+.v2 .pt-item{border-bottom-color:var(--borda-gelo)}
+.v2 .pt-n{font:700 15px/1 var(--sans);letter-spacing:.1em;color:var(--clay);align-self:center}
+.v2 .pt-t{font:700 clamp(22px,2.4vw,28px)/1.2 var(--sans);letter-spacing:-.025em}
+.v2 .pt-r{font-size:16px;color:var(--texto)}
+.v2 .pt-item>summary{padding:28px 0 26px;align-items:center}
+.v2 .pt-item>summary:hover .pt-x{background:var(--gelo)}
+.v2 .pt-item[open]{background:transparent}
+.v2 .pt-corpo h3{border-top-color:var(--borda-gelo);font-weight:700;font-size:12px}
+.v2 .pt-corpo p,.v2 .pt-corpo li{color:var(--texto)}
+.v2 .pt-m h4{font:700 20px/1.25 var(--sans);letter-spacing:-.015em}
+.v2 .pt-m::before{font:700 14px/29px var(--sans);background:#fff}
+.v2 .pt-perso{background:var(--gelo);border-radius:20px;padding:26px 28px 30px}
+.v2 .pt-duas h4{font:italic 500 23px var(--serif);color:var(--clay)}
+.v2 .pt-baixa{background:var(--gelo);border-radius:20px;padding:26px 28px}
+
+@media(max-width:760px){
+  .v2 #sobre .sobre-reflexoes .ideas-grid{padding:40px 22px;border-radius:22px}
+  .v2 .contact-box{padding:36px 24px;border-radius:22px}
+  .v2 .pt-perso,.v2 .pt-baixa{padding:22px 20px}
+}
+
+/* Contato: vence as regras antigas com #contato */
+.v2 #contato .contact-box{background:var(--gelo);border-radius:28px;padding:64px 52px;max-width:820px}
+.v2 #contato .contact-box h2{font:800 clamp(36px,4.6vw,56px)/1.05 var(--sans);letter-spacing:-.04em;color:var(--ink);margin:10px 0 18px}
+.v2 #contato .contact-box p{font-size:17px;max-width:560px;color:var(--texto)}
+@media(max-width:760px){.v2 #contato .contact-box{padding:40px 22px;border-radius:22px}}
+/* Abas abertas por link direto (#escrita, #contato): o cabeçalho não cobre o início */
+.v2 .tab-panel{scroll-margin-top:100px}
+/* blocos em gelo sem sombra, como na Palestra e na Oficina */
+.v2 .e-card,.v2 .e-card:hover,.v2 #contato .contact-box,.v2 #sobre .credentials,.v2 #sobre .sobre-reflexoes .ideas-grid{box-shadow:none}
+@media(max-width:760px){.v2 .section-head h2 br{display:none}}
