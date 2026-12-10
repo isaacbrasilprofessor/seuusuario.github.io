@@ -1,4 +1,6 @@
 <!DOCTYPE html>
+<!-- Gerado por scripts/gerar_praticas.py a partir de _fontes/praticas.html. Não edite aqui. -->
+
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
@@ -39,32 +41,79 @@
   <link rel="stylesheet" href="../visual-novo.css">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": "https://isaacbrasil.com.br/praticas/#pagina",
-        "name": "Práticas: metodologias ativas com IA",
-        "url": "https://isaacbrasil.com.br/praticas/",
-        "author": { "@id": "https://isaacbrasil.com.br/#isaac" },
-        "inLanguage": "pt-BR"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://isaacbrasil.com.br/praticas/#pagina",
+      "name": "Práticas: metodologias ativas com IA",
+      "url": "https://isaacbrasil.com.br/praticas/",
+      "author": {
+        "@id": "https://isaacbrasil.com.br/#isaac"
       },
-      {
-        "@type": "Person",
-        "@id": "https://isaacbrasil.com.br/#isaac",
-        "name": "Isaac Brasil",
-        "url": "https://isaacbrasil.com.br/"
-      },
-      {
-        "@type": "BreadcrumbList",
+      "inLanguage": "pt-BR",
+      "mainEntity": {
+        "@type": "ItemList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Isaac Brasil", "item": "https://isaacbrasil.com.br/" },
-          { "@type": "ListItem", "position": 2, "name": "Práticas", "item": "https://isaacbrasil.com.br/praticas/" }
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Aprendizagem Baseada em Problemas com IA",
+            "url": "https://isaacbrasil.com.br/praticas/pbl/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sala de aula invertida com IA",
+            "url": "https://isaacbrasil.com.br/praticas/sala-de-aula-invertida/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Peer Instruction com IA",
+            "url": "https://isaacbrasil.com.br/praticas/peer-instruction/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Estudo de caso com IA",
+            "url": "https://isaacbrasil.com.br/praticas/estudo-de-caso/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Júri simulado com IA",
+            "url": "https://isaacbrasil.com.br/praticas/juri-simulado/"
+          }
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://isaacbrasil.com.br/#isaac",
+      "name": "Isaac Brasil",
+      "url": "https://isaacbrasil.com.br/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Isaac Brasil",
+          "item": "https://isaacbrasil.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Práticas",
+          "item": "https://isaacbrasil.com.br/praticas/"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body class="v2 plano">
@@ -99,520 +148,35 @@
 
       <div class="pt-lista">
 
-        <!-- ===================== 01 PBL ===================== -->
-        <details class="pt-item" id="pbl" data-titulo="Aprendizagem Baseada em Problemas com IA">
-          <summary>
+        <a class="pt-item pt-link" href="pbl/">
             <span class="pt-n">01</span>
             <span><span class="pt-t">Aprendizagem Baseada em Problemas</span><span class="pt-r">A IA vira tutora do grupo e só faz perguntas.</span></span>
-            <span class="pt-x" aria-hidden="true"></span>
-          </summary>
-          <div class="pt-corpo">
+            <span class="pt-x pt-seta" aria-hidden="true"></span>
+        </a>
 
-            <h3>Por que funciona</h3>
-            <p class="pt-lead">O aluno aprende porque se enrosca num problema real e aberto. Com IA, esse enrosco some em segundos. A saída não é proibir: é decidir quando a IA entra e o que o aluno faz com o que ela diz.</p>
-
-            <h3>Quem faz o quê</h3>
-            <div class="pt-duas">
-              <div><h4>Professor</h4><ul>
-                <li>Escolhe um problema aberto, sem resposta única</li>
-                <li>Testa o prompt antes da aula</li>
-                <li>Planta um erro na resposta da IA</li>
-                <li>Pergunta mais do que explica</li>
-                <li>Avalia o caminho, não só a solução</li></ul></div>
-              <div><h4>Aluno</h4><ul>
-                <li>Pensa antes de abrir a IA</li>
-                <li>Usa a IA para descobrir o que não sabe</li>
-                <li>Confere cada dado em 2 fontes</li>
-                <li>Reescreve com a própria voz e declara o uso</li>
-                <li>Revê as próprias hipóteses</li></ul></div>
-            </div>
-
-            <div class="pt-perso">
-              <h4>Ajuste seus prompts</h4>
-              <div class="pt-campos">
-                <label>Tema ou conteúdo<input data-campo="tema" type="text" placeholder="fotossíntese, precificação…" autocomplete="off"></label>
-                <label>Nível de ensino<input data-campo="nivel" type="text" placeholder="ensino médio, graduação…" autocomplete="off"></label>
-                <label>Contexto<input data-campo="contexto" type="text" placeholder="30 alunos de Administração, 2º semestre" autocomplete="off"></label>
-              </div>
-            </div>
-
-            <h3>Antes da aula</h3>
-            <p>O passo mais difícil do PBL é ter um bom problema: aberto, realista e sem resposta única. Use este prompt para gerar opções e escolha (ou adapte) uma.</p>
-            <div class="pt-prompt" data-modelo="problema" data-rotulo="Para o professor · criar o problema"></div>
-            <p class="pt-nota"><b>Teste antes</b>Rode o prompt do momento 2 na IA que a turma vai usar. Cada ferramenta reage de um jeito.</p>
-
-            <h3>A aula em 6 momentos</h3>
-            <p>Cerca de 2h30: cabe em uma aula longa ou em dois encontros (momentos 1 a 3, depois 4 a 6). Grupos de 4 a 5 alunos.</p>
-            <ol class="pt-linha">
-              <li class="pt-m" data-n="1">
-                <h4>O problema chega</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>20 min</span></div>
-                <p>Celulares virados para baixo. O grupo lê o problema e preenche um quadro com três colunas: <b>o que já sabemos</b>, <b>nossas hipóteses</b> e <b>o que precisamos descobrir</b>. Fotografe o quadro: ele volta no momento 5.</p>
-                <p class="pt-q">“O que a gente já pensa?”</p>
-              </li>
-              <li class="pt-m" data-n="2">
-                <h4>A IA vira tutora</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="4"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span>intenso</span></span><span>25 min</span></div>
-                <p>O grupo conversa com a IA configurada para perguntar, não responder. Um aluno anota as perguntas que a IA fez.</p>
-                <div class="pt-prompt" data-modelo="tutor" data-rotulo="Para os alunos · colar na IA"></div>
-                <p class="pt-q">“Que perguntas a IA nos fez?”</p>
-              </li>
-              <li class="pt-m" data-n="3">
-                <h4>Pesquisa com fonte</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="3"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>alto</span></span><span>30 min</span></div>
-                <p>A IA ajuda a pesquisar, mas <b>cada dado que vem dela precisa de 2 fontes</b>. O grupo marca cada um: confirmei, não achei ou ficou em dúvida.</p>
-                <div class="pt-prompt" data-modelo="pesquisa" data-rotulo="Para os alunos · pesquisar pedindo a fonte"></div>
-                <p class="pt-nota"><b>Truque do professor</b>Leve uma resposta da IA com um erro plantado. O grupo que achar primeiro ganha a rodada.</p>
-                <div class="pt-prompt" data-modelo="erro" data-rotulo="Para o professor · resposta com erro plantado"></div>
-                <p class="pt-q">“De onde vem isso?”</p>
-              </li>
-              <li class="pt-m" data-n="4">
-                <h4>Solução com a voz do grupo</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="2"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i></i><i></i><span>médio</span></span><span>30 min</span></div>
-                <p>O grupo escreve a solução. A IA pode comentar o rascunho, em forma de pergunta, sem reescrever nenhum trecho. No fim, o grupo preenche a declaração de uso.</p>
-                <div class="pt-prompt" data-modelo="feedback" data-rotulo="Para os alunos · feedback que pede justificativa"></div>
-                <div class="pt-prompt" data-modelo="declaracao" data-rotulo="Para os alunos · declaração de uso da IA"></div>
-                <p class="pt-q">“O que é nosso aqui?”</p>
-              </li>
-              <li class="pt-m" data-n="5">
-                <h4>Debate entre grupos</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="1"><em>Uso da IA</em><i class="on"></i><i></i><i></i><i></i><span>baixo</span></span><span>25 min</span></div>
-                <p>Cada grupo apresenta a solução e volta ao quadro do momento 1. A IA só entra para checar um dado contestado.</p>
-                <p class="pt-q">“Qual hipótese nossa caiu? Por quê?”</p>
-              </li>
-              <li class="pt-m" data-n="6">
-                <h4>Reflexão individual, sem nota</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>15 min</span></div>
-                <p>Cada aluno escreve algumas linhas, sem IA e sem nota, para responder:</p>
-                <p class="pt-q">“O que eu achava no começo que não acho mais?”</p>
-              </li>
-            </ol>
-
-            <h3>Riscos que esta prática previne ou reduz</h3>
-            <ul class="pt-riscos">
-              <li><div><b>Copiar a solução da IA sem pensar</b>O grupo pensa antes (momento 1), e a IA não entrega a resposta (momento 2).</div></li>
-              <li><div><b>Fonte inventada que ninguém confere</b>Cada dado precisa de 2 fontes, e o erro plantado treina o olhar (momento 3).</div></li>
-              <li><div><b>Reflexão escrita só para agradar o professor</b>O debate é entre pessoas, e a reflexão final não vale nota (momentos 5 e 6).</div></li>
-            </ul>
-            <p class="pt-nota"><b>Sem acesso à IA?</b>Turma sem acesso ou abaixo da idade mínima da ferramenta: faça os momentos 2 e 3 com a IA projetada. O professor digita, os alunos respondem e conferem.</p>
-
-            <h3>Referências</h3>
-            <ul class="pt-refs">
-              <li>Dochy, F., Segers, M., Van den Bossche, P., &amp; Gijbels, D. (2003). Effects of problem-based learning: a meta-analysis. <i>Learning and Instruction, 13</i>(5), 533–568. <a href="https://doi.org/10.1016/S0959-4752(02)00025-7" target="_blank" rel="noopener">Ver artigo</a></li>
-              <li>Liu, Y., &amp; Pásztor, A. (2022). Effects of problem-based learning instructional intervention on critical thinking in higher education: a meta-analysis. <i>Thinking Skills and Creativity, 45</i>, 101069. <a href="https://www.sciencedirect.com/science/article/pii/S1871187122000724" target="_blank" rel="noopener">Ver artigo</a></li>
-            </ul>
-
-            <div class="pt-baixa">
-              <p>Leve esta metodologia para o Word, com os prompts já ajustados ao seu tema.</p>
-              <button class="pt-baixar" type="button" data-baixar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Baixar em Word</button>
-            </div>
-          </div>
-        </details>
-
-        <!-- ===================== 02 SALA DE AULA INVERTIDA ===================== -->
-        <details class="pt-item" id="sala-invertida" data-titulo="Sala de aula invertida com IA">
-          <summary>
+        <a class="pt-item pt-link" href="sala-de-aula-invertida/">
             <span class="pt-n">02</span>
             <span><span class="pt-t">Sala de aula invertida</span><span class="pt-r">A IA testa o que o aluno estudou, em vez de resumir.</span></span>
-            <span class="pt-x" aria-hidden="true"></span>
-          </summary>
-          <div class="pt-corpo">
+            <span class="pt-x pt-seta" aria-hidden="true"></span>
+        </a>
 
-            <h3>Por que funciona</h3>
-            <p class="pt-lead">O aluno aprende porque chega à aula já tendo visto o conteúdo, e o tempo em sala vira prática. Com IA, o estudo prévio vira um resumo pedido em segundos. A saída: a IA testa o que o aluno leu, em vez de resumir.</p>
-
-            <h3>Quem faz o quê</h3>
-            <div class="pt-duas">
-              <div><h4>Professor</h4><ul>
-                <li>Escolhe um material curto</li>
-                <li>Testa o prompt de checagem</li>
-                <li>Lê os tickets antes de explicar</li>
-                <li>Usa a aula para prática, não para repetir o vídeo</li>
-                <li>Retoma as dúvidas comuns</li></ul></div>
-              <div><h4>Aluno</h4><ul>
-                <li>Estuda o material antes de abrir a IA</li>
-                <li>Usa a IA para se testar, não para resumir</li>
-                <li>Leva a dúvida real para a aula</li>
-                <li>Tenta com o grupo antes da IA</li>
-                <li>Compara o que entendia antes e depois</li></ul></div>
-            </div>
-
-            <div class="pt-perso">
-              <h4>Ajuste seus prompts</h4>
-              <div class="pt-campos">
-                <label>Tema ou conteúdo<input data-campo="tema" type="text" placeholder="fotossíntese, precificação…" autocomplete="off"></label>
-                <label>Nível de ensino<input data-campo="nivel" type="text" placeholder="ensino médio, graduação…" autocomplete="off"></label>
-                <label>Contexto<input data-campo="contexto" type="text" placeholder="30 alunos de Administração, 2º semestre" autocomplete="off"></label>
-              </div>
-            </div>
-
-            <h3>Antes da aula</h3>
-            <p>Escolha um material curto, como um vídeo de até 10 minutos ou um texto de 2 páginas. Depois, prepare os problemas que a turma vai resolver em aula.</p>
-            <div class="pt-prompt" data-modelo="problemas" data-rotulo="Para o professor · criar os problemas da aula"></div>
-            <p class="pt-nota"><b>Teste antes</b>Rode o prompt do momento 2 na IA que a turma vai usar. Cada ferramenta reage de um jeito.</p>
-
-            <h3>A aula em 5 momentos</h3>
-            <p>Os momentos 1 e 2 acontecem em casa, antes da aula. Os momentos 3 a 5 cabem em uma aula de cerca de 1h10, com grupos de 3 a 4 alunos.</p>
-            <ol class="pt-linha">
-              <li class="pt-m" data-n="1">
-                <h4>Antes da aula, o material</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>em casa</span></div>
-                <p>O aluno estuda o material sem pedir resumo à IA e anota duas coisas: <b>uma coisa que entendi</b> e <b>uma coisa que não entendi</b>.</p>
-                <p class="pt-q">“O que eu entendi sozinho?”</p>
-              </li>
-              <li class="pt-m" data-n="2">
-                <h4>Em casa, a IA testa</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="3"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>alto</span></span><span>em casa, 15 min</span></div>
-                <p>Depois de estudar, o aluno pede à IA que faça perguntas sobre o material, uma por vez. A IA não resume nem dá a resposta antes de o aluno tentar.</p>
-                <div class="pt-prompt" data-modelo="checagem" data-rotulo="Para os alunos · colar na IA"></div>
-                <p>O aluno anota onde errou: esse é o material que ele leva para a aula.</p>
-                <p class="pt-q">“Onde eu travei?”</p>
-              </li>
-              <li class="pt-m" data-n="3">
-                <h4>A aula começa pela dúvida</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>15 min</span></div>
-                <p>Cada aluno entrega um ticket de entrada com três linhas: <b>a pergunta da IA que eu errei</b>, <b>o que ainda não entendi</b> e <b>uma resposta da IA que eu não aceitaria sem conferir</b>.</p>
-                <p class="pt-nota"><b>Truque do professor</b>Leia os tickets nos primeiros minutos e agrupe as dúvidas: elas viram a pauta da aula.</p>
-                <p class="pt-q">“O que eu ainda não sei?”</p>
-              </li>
-              <li class="pt-m" data-n="4">
-                <h4>Em aula, o grupo aplica</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="2"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i></i><i></i><span>médio</span></span><span>40 min</span></div>
-                <p>Os grupos resolvem os problemas. Se travarem: primeiro tentam sozinhos por 5 minutos, depois perguntam a outro grupo e só então pedem à IA que <b>confira um passo</b>, sem resolver o resto.</p>
-                <div class="pt-prompt" data-modelo="conferir" data-rotulo="Para os alunos · conferir um passo"></div>
-                <p class="pt-q">“Esse passo está certo? Por quê?”</p>
-              </li>
-              <li class="pt-m" data-n="5">
-                <h4>O fechamento volta ao começo, sem nota</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>15 min</span></div>
-                <p>O professor retoma as 3 dúvidas mais comuns e mostra onde a IA ajudou e onde confundiu. Cada aluno relê o que anotou no momento 1 e responde, sem nota:</p>
-                <p class="pt-q">“O que mudou no que eu entendi?”</p>
-              </li>
-            </ol>
-
-            <h3>Riscos que esta prática previne ou reduz</h3>
-            <ul class="pt-riscos">
-              <li><div><b>Pedir o resumo à IA e pular o material</b>O aluno estuda antes (momento 1), e a IA testa em vez de resumir (momento 2).</div></li>
-              <li><div><b>Achar que entendeu porque a IA explicou bem</b>As perguntas da IA mostram onde o aluno travou, e o ticket registra isso (momentos 2 e 3).</div></li>
-              <li><div><b>Chegar à aula sem nenhuma dúvida para trazer</b>O ticket de entrada pede a dúvida real, e ela vira a pauta da aula (momento 3).</div></li>
-            </ul>
-            <p class="pt-nota"><b>Sem acesso à IA?</b>Turma sem acesso ou abaixo da idade mínima da ferramenta: imprima as perguntas de checagem geradas pelo professor, ou faça o momento 2 no início da aula com a IA projetada.</p>
-
-            <h3>Referências</h3>
-            <ul class="pt-refs">
-              <li>Strelan, P., Osborn, A., &amp; Palmer, E. (2020). The flipped classroom: a meta-analysis of effects on student performance across disciplines and education levels. <i>Educational Research Review, 30</i>, 100314. <a href="https://doi.org/10.1016/j.edurev.2020.100314" target="_blank" rel="noopener">Ver artigo</a></li>
-              <li>van Alten, D. C. D., Phielix, C., Janssen, J., &amp; Kester, L. (2019). Effects of flipping the classroom on learning outcomes and satisfaction: a meta-analysis. <i>Educational Research Review, 28</i>, 100281. <a href="https://doi.org/10.1016/j.edurev.2019.05.003" target="_blank" rel="noopener">Ver artigo</a></li>
-            </ul>
-
-            <div class="pt-baixa">
-              <p>Leve esta metodologia para o Word, com os prompts já ajustados ao seu tema.</p>
-              <button class="pt-baixar" type="button" data-baixar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Baixar em Word</button>
-            </div>
-          </div>
-        </details>
-
-        <!-- ===================== 03 PEER INSTRUCTION ===================== -->
-        <details class="pt-item" id="peer-instruction" data-titulo="Peer Instruction com IA">
-          <summary>
+        <a class="pt-item pt-link" href="peer-instruction/">
             <span class="pt-n">03</span>
             <span><span class="pt-t">Peer Instruction</span><span class="pt-r">A IA só entra depois do voto da dupla.</span></span>
-            <span class="pt-x" aria-hidden="true"></span>
-          </summary>
-          <div class="pt-corpo">
+            <span class="pt-x pt-seta" aria-hidden="true"></span>
+        </a>
 
-            <h3>Por que funciona</h3>
-            <p class="pt-lead">O par ensina porque precisa convencer: ao discutir uma questão com o colega, os dois entendem melhor, mesmo quando nenhum sabia a resposta. Com IA, a resposta chega antes da conversa. A saída: a IA só entra depois do voto.</p>
-
-            <h3>Quem faz o quê</h3>
-            <div class="pt-duas">
-              <div><h4>Professor</h4><ul>
-                <li>Escolhe uma questão com erro convincente</li>
-                <li>Não revela a resposta antes do 2º voto</li>
-                <li>Mostra os votos sem julgar</li>
-                <li>Usa a ideia errada mais votada</li>
-                <li>Explica por último</li></ul></div>
-              <div><h4>Aluno</h4><ul>
-                <li>Vota sozinho antes de conversar</li>
-                <li>Convence com argumento, não com “eu acho”</li>
-                <li>Compara a explicação da IA com a da dupla</li>
-                <li>Ensina a IA que pensa errado</li>
-                <li>Muda de ideia só com bom motivo</li></ul></div>
-            </div>
-
-            <div class="pt-perso">
-              <h4>Ajuste seus prompts</h4>
-              <div class="pt-campos">
-                <label>Tema ou conteúdo<input data-campo="tema" type="text" placeholder="fotossíntese, precificação…" autocomplete="off"></label>
-                <label>Nível de ensino<input data-campo="nivel" type="text" placeholder="ensino médio, graduação…" autocomplete="off"></label>
-                <label>Contexto<input data-campo="contexto" type="text" placeholder="30 alunos de Administração, 2º semestre" autocomplete="off"></label>
-              </div>
-            </div>
-
-            <h3>Antes da aula</h3>
-            <p>Tudo depende de uma boa questão: conceitual, de múltipla escolha e com uma alternativa errada que pareça certa. Use este prompt para gerar opções e escolha uma.</p>
-            <div class="pt-prompt" data-modelo="questoes" data-rotulo="Para o professor · criar as questões"></div>
-            <p class="pt-nota"><b>Teste antes</b>Se quase toda a turma acertar no primeiro voto, a questão está fácil demais para gerar discussão: troque por outra.</p>
-
-            <h3>A aula em 5 momentos</h3>
-            <p>Cerca de 50 minutos por questão. Dá para repetir o ciclo com 2 questões em uma aula. Os alunos trabalham em duplas.</p>
-            <ol class="pt-linha">
-              <li class="pt-m" data-n="1">
-                <h4>Uma pergunta, um voto</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>5 min</span></div>
-                <p>O professor projeta a questão. Cada aluno vota sozinho, com cartão ou mão levantada, e anota em uma linha por que escolheu aquela alternativa. A IA fica fechada.</p>
-                <p class="pt-q">“Qual é a minha resposta, e por quê?”</p>
-              </li>
-              <li class="pt-m" data-n="2">
-                <h4>A dupla discute e vota de novo</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>10 min</span></div>
-                <p>As duplas conversam, de preferência com quem votou diferente, e votam de novo. A regra da conversa: <b>só vale argumento</b>. “Eu acho” não convence ninguém.</p>
-                <p class="pt-q">“O que me fez mudar ou manter?”</p>
-              </li>
-              <li class="pt-m" data-n="3">
-                <h4>A IA entra depois do voto</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="3"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>alto</span></span><span>10 min</span></div>
-                <p>Só agora a dupla consulta a IA. Ela explica a resposta e aponta o que está certo e o que está incompleto na justificativa da dupla.</p>
-                <div class="pt-prompt" data-modelo="explicar" data-rotulo="Para os alunos · colar na IA depois do voto"></div>
-                <p class="pt-nota"><b>Combinado da turma</b>Se a IA discordar, ninguém troca de resposta sem um argumento.</p>
-                <p class="pt-q">“Quem explicou melhor: nós ou a IA?”</p>
-              </li>
-              <li class="pt-m" data-n="4">
-                <h4>A IA é o aluno que pensa errado</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="2"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i></i><i></i><span>médio</span></span><span>15 min</span></div>
-                <p>A dupla pede à IA que defenda a alternativa errada mais votada da turma. A dupla precisa convencê-la: ensinar é o teste final.</p>
-                <div class="pt-prompt" data-modelo="aluno-errado" data-rotulo="Para os alunos · ensinar a IA que pensa errado"></div>
-                <p class="pt-q">“Por que essa ideia errada parece tão certa?”</p>
-              </li>
-              <li class="pt-m" data-n="5">
-                <h4>O professor fecha com a turma, sem nota</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>10 min</span></div>
-                <p>O professor mostra os votos de antes e de depois da conversa e só então explica o conceito. Cada aluno escreve uma linha, sem nota:</p>
-                <p class="pt-q">“Qual era a ideia errada mais convincente?”</p>
-              </li>
-            </ol>
-
-            <h3>Riscos que esta prática previne ou reduz</h3>
-            <ul class="pt-riscos">
-              <li><div><b>Votar no que a IA respondeu, sem pensar</b>O voto e a discussão acontecem antes de abrir a IA (momentos 1 e 2).</div></li>
-              <li><div><b>Aceitar a explicação da IA sem comparar</b>A dupla compara a explicação da IA com a própria e só muda com argumento (momento 3).</div></li>
-              <li><div><b>Decorar a alternativa sem entender o conceito</b>Para convencer a IA que pensa errado, a dupla precisa explicar o porquê (momento 4).</div></li>
-            </ul>
-            <p class="pt-nota"><b>Sem acesso à IA?</b>Turma sem acesso ou abaixo da idade mínima da ferramenta: faça os momentos 3 e 4 com a IA projetada. O professor digita a justificativa de uma dupla, e a turma inteira responde à IA que pensa errado.</p>
-
-            <h3>Referências</h3>
-            <ul class="pt-refs">
-              <li>Smith, M. K., Wood, W. B., Adams, W. K., Wieman, C., Knight, J. K., Guild, N., &amp; Su, T. T. (2009). Why peer discussion improves student performance on in-class concept questions. <i>Science, 323</i>(5910), 122–124. <a href="https://doi.org/10.1126/science.1165919" target="_blank" rel="noopener">Ver artigo</a></li>
-              <li>Lasry, N., Charles, E., &amp; Whittaker, C. (2016). Effective variations of peer instruction: the effects of peer discussions, committing to an answer, and reaching a consensus. <i>American Journal of Physics, 84</i>(8), 639–645. <a href="https://doi.org/10.1119/1.4955150" target="_blank" rel="noopener">Ver artigo</a></li>
-            </ul>
-
-            <div class="pt-baixa">
-              <p>Leve esta metodologia para o Word, com os prompts já ajustados ao seu tema.</p>
-              <button class="pt-baixar" type="button" data-baixar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Baixar em Word</button>
-            </div>
-          </div>
-        </details>
-
-        <!-- ===================== 04 ESTUDO DE CASO ===================== -->
-        <details class="pt-item" id="estudo-de-caso" data-titulo="Estudo de caso com IA">
-          <summary>
+        <a class="pt-item pt-link" href="estudo-de-caso/">
             <span class="pt-n">04</span>
             <span><span class="pt-t">Estudo de caso</span><span class="pt-r">O grupo audita uma análise da IA com erros plantados.</span></span>
-            <span class="pt-x" aria-hidden="true"></span>
-          </summary>
-          <div class="pt-corpo">
+            <span class="pt-x pt-seta" aria-hidden="true"></span>
+        </a>
 
-            <h3>Por que funciona</h3>
-            <p class="pt-lead">O caso ensina porque o aluno decide com dados, num problema parecido com o real. Com IA, a análise pronta soa de especialista e convence. A saída: o aluno audita a análise da IA antes de decidir.</p>
-
-            <h3>Quem faz o quê</h3>
-            <div class="pt-duas">
-              <div><h4>Professor</h4><ul>
-                <li>Escolhe um caso com mais de uma saída</li>
-                <li>Planta erros na análise da IA</li>
-                <li>Muda um dado na plenária</li>
-                <li>Avalia a justificativa, não só a decisão</li>
-                <li>Fecha com os conceitos do caso</li></ul></div>
-              <div><h4>Aluno</h4><ul>
-                <li>Separa fato de suposição</li>
-                <li>Audita a análise da IA</li>
-                <li>Compara com a análise do grupo</li>
-                <li>Decide e justifica com dados</li>
-                <li>Revê a decisão quando o contexto muda</li></ul></div>
-            </div>
-
-            <div class="pt-perso">
-              <h4>Ajuste seus prompts</h4>
-              <div class="pt-campos">
-                <label>Tema ou conteúdo<input data-campo="tema" type="text" placeholder="fotossíntese, precificação…" autocomplete="off"></label>
-                <label>Nível de ensino<input data-campo="nivel" type="text" placeholder="ensino médio, graduação…" autocomplete="off"></label>
-                <label>Contexto<input data-campo="contexto" type="text" placeholder="30 alunos de Administração, 2º semestre" autocomplete="off"></label>
-              </div>
-            </div>
-
-            <h3>Antes da aula</h3>
-            <p>Um bom caso tem dados suficientes para decidir e mais de uma saída defensável. Use este prompt para gerar opções e escolha (ou adapte) uma.</p>
-            <div class="pt-prompt" data-modelo="caso" data-rotulo="Para o professor · criar o caso"></div>
-            <p class="pt-nota"><b>Teste antes</b>Rode o prompt do momento 2 antes da aula e confira se os dois erros plantados são difíceis de ver, mas possíveis de achar.</p>
-
-            <h3>A aula em 5 momentos</h3>
-            <p>Cerca de 1h45: cabe em uma aula longa ou em dois encontros (momentos 1 a 3, depois 4 e 5). Grupos de 4 a 5 alunos.</p>
-            <ol class="pt-linha">
-              <li class="pt-m" data-n="1">
-                <h4>O grupo separa os fatos</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>20 min</span></div>
-                <p>O caso chega impresso, sem IA. O grupo organiza o que leu em três partes: <b>fatos do caso</b>, <b>o problema central</b> e <b>decisões possíveis</b>.</p>
-                <p class="pt-q">“O que é fato e o que é suposição?”</p>
-              </li>
-              <li class="pt-m" data-n="2">
-                <h4>A IA analisa, o grupo audita</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="3"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>alto</span></span><span>25 min</span></div>
-                <p>O professor leva uma análise do caso feita pela IA, com um erro de raciocínio e uma suposição sem base plantados de propósito. Os grupos recebem só a análise. Quem achar os 2 erros, ganha.</p>
-                <div class="pt-prompt" data-modelo="analise-erro" data-rotulo="Para o professor · análise com erros plantados"></div>
-                <p class="pt-q">“Onde a IA errou?”</p>
-              </li>
-              <li class="pt-m" data-n="3">
-                <h4>O grupo compara as análises</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="2"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i></i><i></i><span>médio</span></span><span>20 min</span></div>
-                <p>O grupo escreve a própria análise e preenche duas colunas: <b>a IA viu e nós não</b> e <b>nós vimos e a IA não</b>. A IA pode apontar lacunas, em forma de pergunta, sem reescrever.</p>
-                <div class="pt-prompt" data-modelo="comparar" data-rotulo="Para os alunos · apontar o que faltou"></div>
-                <p class="pt-q">“O que a IA não sabe desse contexto?”</p>
-              </li>
-              <li class="pt-m" data-n="4">
-                <h4>A decisão é do grupo</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="1"><em>Uso da IA</em><i class="on"></i><i></i><i></i><i></i><span>baixo</span></span><span>20 min</span></div>
-                <p>O grupo decide e preenche a ficha. A IA só entra para checar um dado.</p>
-                <p class="pt-nota"><b>Ficha da decisão</b>Decidimos [o quê] porque [por quê]. O dado que mais pesou foi [qual]. O risco da nossa decisão é [qual]. Da IA, aproveitamos [o quê] e descartamos [o quê].</p>
-                <p class="pt-q">“Qual dado sustenta a decisão?”</p>
-              </li>
-              <li class="pt-m" data-n="5">
-                <h4>E se o caso mudasse?</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>20 min</span></div>
-                <p>Na plenária, os grupos defendem decisões diferentes. Depois, o professor muda um dado do caso e pergunta se cada decisão ainda vale.</p>
-                <p class="pt-q">“A nossa decisão ainda vale?”</p>
-              </li>
-            </ol>
-
-            <h3>Riscos que esta prática previne ou reduz</h3>
-            <ul class="pt-riscos">
-              <li><div><b>Aceitar a análise da IA porque parece de especialista</b>O grupo audita uma análise com erros plantados antes de confiar nela (momento 2).</div></li>
-              <li><div><b>Decidir sem voltar aos dados do caso</b>A ficha pede o dado que sustenta a decisão (momentos 1 e 4).</div></li>
-              <li><div><b>Todos os grupos entregarem a mesma resposta</b>Cada grupo escreve a própria análise, e a plenária confronta decisões diferentes (momentos 3 e 5).</div></li>
-            </ul>
-            <p class="pt-nota"><b>Sem acesso à IA?</b>Turma sem acesso ou abaixo da idade mínima da ferramenta: o momento 2 já funciona com a análise impressa. No momento 3, o professor projeta a IA e digita a análise de um grupo.</p>
-
-            <h3>Referências</h3>
-            <ul class="pt-refs">
-              <li>Bayona, J. A., &amp; Durán, W. F. (2024). A meta-analysis of the influence of case method and lecture teaching on cognitive and affective learning outcomes. <i>The International Journal of Management Education, 22</i>(1), 100935. <a href="https://doi.org/10.1016/j.ijme.2024.100935" target="_blank" rel="noopener">Ver artigo</a></li>
-              <li>Bonney, K. M. (2015). Case study teaching method improves student performance and perceptions of learning gains. <i>Journal of Microbiology &amp; Biology Education, 16</i>(1), 21–28. <a href="https://doi.org/10.1128/jmbe.v16i1.846" target="_blank" rel="noopener">Ver artigo</a></li>
-            </ul>
-
-            <div class="pt-baixa">
-              <p>Leve esta metodologia para o Word, com os prompts já ajustados ao seu tema.</p>
-              <button class="pt-baixar" type="button" data-baixar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Baixar em Word</button>
-            </div>
-          </div>
-        </details>
-
-        <!-- ===================== 05 JÚRI SIMULADO ===================== -->
-        <details class="pt-item" id="juri-simulado" data-titulo="Júri simulado com IA">
-          <summary>
+        <a class="pt-item pt-link" href="juri-simulado/">
             <span class="pt-n">05</span>
             <span><span class="pt-t">Júri simulado</span><span class="pt-r">A IA vira o advogado do outro lado e ataca os argumentos.</span></span>
-            <span class="pt-x" aria-hidden="true"></span>
-          </summary>
-          <div class="pt-corpo">
-
-            <h3>Por que funciona</h3>
-            <p class="pt-lead">O júri ensina porque o aluno precisa enfrentar o outro lado com argumentos e provas. Com IA, os argumentos chegam prontos dos dois lados. A saída: a IA ataca os argumentos, e o grupo defende.</p>
-
-            <h3>Quem faz o quê</h3>
-            <div class="pt-duas">
-              <div><h4>Professor</h4><ul>
-                <li>Escolhe um tema com dois lados defensáveis</li>
-                <li>Sorteia os papéis</li>
-                <li>Atua como juiz e cobra fontes</li>
-                <li>Controla o tempo das falas</li>
-                <li>Separa argumento de opinião no fim</li></ul></div>
-              <div><h4>Aluno</h4><ul>
-                <li>Anota a opinião antes de ter um lado</li>
-                <li>Usa a IA para testar os próprios argumentos</li>
-                <li>Traz fonte para cada prova</li>
-                <li>Escuta e responde o outro lado</li>
-                <li>Reconhece o melhor argumento oposto</li></ul></div>
-            </div>
-
-            <div class="pt-perso">
-              <h4>Ajuste seus prompts</h4>
-              <div class="pt-campos">
-                <label>Tema ou conteúdo<input data-campo="tema" type="text" placeholder="fotossíntese, precificação…" autocomplete="off"></label>
-                <label>Nível de ensino<input data-campo="nivel" type="text" placeholder="ensino médio, graduação…" autocomplete="off"></label>
-                <label>Contexto<input data-campo="contexto" type="text" placeholder="30 alunos de Administração, 2º semestre" autocomplete="off"></label>
-              </div>
-            </div>
-
-            <h3>Antes da aula</h3>
-            <p>O júri precisa de uma questão com dois lados defensáveis e fatos que os dois lados possam pesquisar. Use este prompt para gerar opções e escolha uma.</p>
-            <div class="pt-prompt" data-modelo="tema-juri" data-rotulo="Para o professor · criar a questão do júri"></div>
-            <p class="pt-nota"><b>Teste antes</b>Rode o prompt do momento 2 e confira se a IA ataca um argumento por vez, sem entregar argumentos novos.</p>
-
-            <h3>A aula em 5 momentos</h3>
-            <p>Cerca de 1h50: cabe em uma aula longa ou em dois encontros (momentos 1 a 3, depois 4 e 5). Acusação, defesa e testemunhas em grupos de 3 a 5 alunos; o restante da turma é o júri.</p>
-            <ol class="pt-linha">
-              <li class="pt-m" data-n="1">
-                <h4>O caso vai a júri</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>15 min</span></div>
-                <p>O professor apresenta a questão. Antes do sorteio, cada aluno anota a própria opinião. Depois, os papéis são sorteados: <b>acusação</b>, <b>defesa</b>, <b>testemunhas</b> e <b>júri</b>.</p>
-                <p class="pt-q">“O que eu penso antes de ter um lado?”</p>
-              </li>
-              <li class="pt-m" data-n="2">
-                <h4>A IA vira o advogado do outro lado</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="4"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><span>intenso</span></span><span>25 min</span></div>
-                <p>Acusação e defesa escrevem seus argumentos e pedem à IA que ataque um por vez. A IA não escreve argumentos novos: só testa os do grupo. Ataque sem resposta vira pesquisa do grupo.</p>
-                <div class="pt-prompt" data-modelo="advogado" data-rotulo="Para os alunos · colar na IA"></div>
-                <p class="pt-q">“Qual argumento nosso não aguentou?”</p>
-              </li>
-              <li class="pt-m" data-n="3">
-                <h4>Toda prova tem fonte</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="3"><em>Uso da IA</em><i class="on"></i><i class="on"></i><i class="on"></i><i></i><span>alto</span></span><span>25 min</span></div>
-                <p>Cada fato usado no júri vai para a ficha de prova, marcado como <b>aceito</b>, <b>recusado</b> ou <b>a checar</b>. A IA ajuda a buscar, mas <b>a IA não é fonte</b>: vale o documento que ela indicar, depois de conferido.</p>
-                <div class="pt-prompt" data-modelo="provas" data-rotulo="Para os alunos · buscar provas pedindo a fonte"></div>
-                <p class="pt-nota"><b>O professor é o juiz</b>Pode pedir a fonte de qualquer fato durante o julgamento. Sem fonte, a prova cai.</p>
-                <p class="pt-q">“De onde vem essa prova?”</p>
-              </li>
-              <li class="pt-m" data-n="4">
-                <h4>O julgamento é entre pessoas</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>30 min</span></div>
-                <p>Celular guardado: vale o que o grupo preparou. A sequência sugerida é abertura de cada lado (3 min), testemunhas e provas (10 min), réplica (2 min) e alegações finais (2 min).</p>
-                <p class="pt-q">“O que o outro lado disse que eu não esperava?”</p>
-              </li>
-              <li class="pt-m" data-n="5">
-                <h4>Veredito e troca de lado, sem nota</h4>
-                <div class="pt-mmeta"><span class="pt-ia" data-uso="0"><em>Uso da IA</em><i></i><i></i><i></i><i></i><span>nenhum</span></span><span>15 min</span></div>
-                <p>O júri vota e justifica o voto. Depois, cada aluno escreve, sem nota, o melhor argumento do lado oposto ao seu.</p>
-                <p class="pt-q">“Onde o outro lado tinha razão?”</p>
-              </li>
-            </ol>
-
-            <h3>Riscos que esta prática previne ou reduz</h3>
-            <ul class="pt-riscos">
-              <li><div><b>Ler no júri argumentos prontos da IA</b>A IA só ataca os argumentos do grupo e não escreve argumentos novos (momento 2).</div></li>
-              <li><div><b>Usar dado inventado como prova</b>Toda prova precisa de fonte conferida, e o juiz pode pedi-la a qualquer momento (momento 3).</div></li>
-              <li><div><b>Defender só o próprio lado sem ouvir o outro</b>A réplica obriga a responder o outro lado, e a troca de lado fecha a aula (momentos 4 e 5).</div></li>
-            </ul>
-            <p class="pt-nota"><b>Sem acesso à IA?</b>Turma sem acesso ou abaixo da idade mínima da ferramenta: faça o momento 2 com a IA projetada, um grupo por vez. No momento 3, leve um dossiê de fontes impresso.</p>
-
-            <h3>Referências</h3>
-            <ul class="pt-refs">
-              <li>Walker, A., &amp; Kettler, T. (2020). Developing critical thinking skills in high ability adolescents: effects of a debate and argument analysis curriculum. <i>Talent, 10</i>(1), 21–39. <a href="https://doi.org/10.46893/talent.758473" target="_blank" rel="noopener">Ver artigo</a></li>
-              <li>Iman, J. N. (2017). Debate instruction in EFL classroom: impacts on the critical thinking and speaking skill. <i>International Journal of Instruction, 10</i>(4), 87–108. <a href="https://doi.org/10.12973/iji.2017.1046a" target="_blank" rel="noopener">Ver artigo</a></li>
-            </ul>
-
-            <div class="pt-baixa">
-              <p>Leve esta metodologia para o Word, com os prompts já ajustados ao seu tema.</p>
-              <button class="pt-baixar" type="button" data-baixar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 19h16"/></svg>Baixar em Word</button>
-            </div>
-          </div>
-        </details>
+            <span class="pt-x pt-seta" aria-hidden="true"></span>
+        </a>
 
       </div>
 
@@ -645,226 +209,8 @@
 
 <script>
 document.getElementById('ano').textContent = new Date().getFullYear();
-
-/* ---------- Modelos de prompt por prática ----------
-   {tema}, {nivel} e {contexto} vêm dos campos da própria prática; [x] fica para o aluno preencher. */
-const MODELOS = {
-  pbl: {
-    problema: `Sou professor de {nivel}. Vou dar uma aula de Aprendizagem Baseada em Problemas sobre {tema}.{contexto}
-Crie 3 opções de problema aberto, realista e sem resposta única, que só possa ser resolvido se os alunos pesquisarem {tema}.
-Para cada opção, traga: o enunciado em até 4 linhas, o que os alunos vão precisar descobrir e um erro comum que podem cometer.
-Não inclua a solução.`,
-    tutor: `Somos um grupo de alunos de {nivel} estudando {tema}. Nosso problema é: [cole o problema].
-Nossas hipóteses são: [liste as hipóteses do grupo].
-Seja o tutor do grupo. Não dê a solução nem diga qual hipótese está certa.
-Faça uma pergunta por vez e espere a nossa resposta antes da próxima.
-Depois de 5 perguntas, liste o que ainda precisamos pesquisar.`,
-    pesquisa: `Estamos pesquisando {tema} para resolver este problema: [cole o problema].
-Liste os dados e conceitos de que mais precisamos. Para cada um, diga de onde vem a informação (autor, instituição e ano).
-Se não tiver certeza de uma fonte, diga que não tem certeza, em vez de inventar.`,
-    erro: `Escreva uma explicação curta sobre {tema} para alunos de {nivel}, com um erro de conceito e um dado sem fonte, ambos plausíveis.{contexto}
-Depois, separadamente e só para mim, diga quais são os erros e como os alunos podem descobri-los.`,
-    feedback: `Leia o rascunho da nossa solução: [cole o texto].
-Aponte no máximo três pontos a melhorar, em forma de pergunta, sem reescrever nenhum trecho.
-No fim, pergunte quais sugestões vamos aceitar e por quê.`,
-    declaracao: `Usamos a IA para [o quê].
-Aceitamos [o quê] porque [por quê].
-Rejeitamos ou modificamos [o quê] porque [por quê].
-Conferimos [qual dado] em [qual fonte].
-O que é nosso neste trabalho é [o quê].`
-  },
-  'sala-invertida': {
-    problemas: `Sou professor de {nivel}. Na sala de aula invertida, os alunos estudam {tema} antes da aula e, em sala, resolvem problemas em grupo.{contexto}
-Crie 4 problemas de aplicação sobre {tema}, do mais simples ao mais desafiador.
-Para cada problema, traga o enunciado e o erro mais comum que os alunos podem cometer.
-Não inclua a resolução.`,
-    checagem: `Estudei um material sobre {tema} (nível: {nivel}).
-Faça 5 perguntas para checar se entendi, uma por vez.
-Não dê a resposta antes de eu tentar. Se eu errar, dê uma pista, não a resposta.
-No fim, diga o que preciso rever no material.`,
-    conferir: `Estamos resolvendo um problema sobre {tema}: [cole o problema].
-Este é o passo em que travamos: [cole o passo].
-Confira só este passo e explique o erro, se houver. Não resolva o resto do problema.`
-  },
-  'peer-instruction': {
-    questoes: `Sou professor de {nivel} e vou usar Peer Instruction em uma aula sobre {tema}.{contexto}
-Crie 3 questões conceituais de múltipla escolha, cada uma com 4 alternativas.
-Em cada questão, inclua uma alternativa errada que pareça certa, baseada num erro comum dos alunos.
-As questões devem testar o entendimento do conceito, não a memória.
-Separadamente e só para mim, indique a alternativa correta e por que a errada convence.`,
-    explicar: `Respondemos esta questão sobre {tema}: [cole a questão].
-Marcamos [alternativa] porque [nossa justificativa].
-Explique a sua resposta. Depois aponte o que está certo e o que está incompleto na nossa justificativa.
-Não diga só a alternativa.`,
-    'aluno-errado': `Finja ser um aluno de {nivel} que acredita nesta ideia sobre {tema}: [ideia errada mais votada].
-Defenda essa ideia com os argumentos que um aluno usaria.
-Só mude de opinião se a nossa explicação convencer. Responda em poucas linhas e espere a nossa resposta.`
-  },
-  'estudo-de-caso': {
-    caso: `Sou professor de {nivel} e vou usar um estudo de caso sobre {tema}.{contexto}
-Crie 2 casos realistas, cada um com uma situação, os dados necessários para decidir e uma pergunta final de decisão.
-Cada caso deve ter mais de uma decisão defensável.
-Não inclua a análise nem a resposta.`,
-    'analise-erro': `Analise este caso como um especialista em {tema}: [cole o caso].
-Inclua de propósito um erro de raciocínio e uma suposição sem base, sem avisar onde estão.
-Depois, separadamente e só para mim, liste os dois erros e onde aparecem.`,
-    comparar: `Este é o caso: [cole o caso].
-Esta é a nossa análise: [cole o texto do grupo].
-Aponte 3 pontos que deixamos de considerar, em forma de pergunta.
-Não reescreva a nossa análise e não diga qual decisão tomar.`
-  },
-  'juri-simulado': {
-    'tema-juri': `Sou professor de {nivel} e vou fazer um júri simulado sobre {tema}.{contexto}
-Sugira 3 questões para o júri, cada uma com dois lados defensáveis.
-Para cada questão, liste os tipos de fatos e fontes que cada lado pode pesquisar.
-Não escreva os argumentos de nenhum dos lados.`,
-    advogado: `Somos a [acusação ou defesa] no júri simulado sobre {tema}.
-Nossos argumentos são: [liste os argumentos].
-Seja o advogado do outro lado. Ataque um argumento por vez com o contra-argumento mais forte e espere a nossa resposta.
-Não nos dê argumentos novos.`,
-    provas: `Estamos preparando provas para um júri sobre {tema}. Nosso argumento é: [cole o argumento].
-Indique que tipo de dado ou documento poderia sustentar esse argumento e onde procurá-lo (instituição, publicação e ano).
-Se não tiver certeza de uma fonte, diga que não tem certeza, em vez de inventar.`
-  }
-};
-
-const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-const CHAVE = 'praticas-campos';
-let valores = {};
-try { valores = JSON.parse(localStorage.getItem(CHAVE) || '{}'); } catch (e) {}
-
-const ICONE_COPIAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>';
-document.querySelectorAll('.pt-prompt').forEach(box => {
-  box.innerHTML = `<div class="pt-ph"><small>${box.dataset.rotulo}</small><span class="pt-acoes">` +
-    `<button class="pt-abrir" type="button" aria-expanded="false">Abrir prompt</button>` +
-    `<button class="pt-copiar" type="button">${ICONE_COPIAR}<span>Copiar</span></button></span></div><div class="pt-texto"></div>`;
-});
-
-function montar(item) {
-  const modelos = MODELOS[item.id] || {};
-  item.querySelectorAll('.pt-prompt').forEach(box => {
-    let t = esc(modelos[box.dataset.modelo] || '');
-    t = t.replace(/\[([^\]]+)\]/g, '<span class="aluno">[$1]</span>');
-    t = t.replace(/\{contexto\}/g, valores.contexto ? ` Contexto: <span class="v">${esc(valores.contexto)}</span>.` : '');
-    t = t.replace(/\{tema\}/g, valores.tema ? `<span class="v">${esc(valores.tema)}</span>` : '<span class="v vazio">[seu tema]</span>');
-    t = t.replace(/\{nivel\}/g, valores.nivel ? `<span class="v">${esc(valores.nivel)}</span>` : '<span class="v vazio">[nível de ensino]</span>');
-    box.querySelector('.pt-texto').innerHTML = t;
-  });
-}
-
-/* Campos de cada prática: o que a pessoa escreve vale para todas e fica salvo no navegador */
-document.querySelectorAll('.pt-item:not(.breve)').forEach(item => {
-  item.querySelectorAll('[data-campo]').forEach(campo => {
-    if (valores[campo.dataset.campo]) campo.value = valores[campo.dataset.campo];
-    campo.addEventListener('input', () => {
-      valores[campo.dataset.campo] = campo.value.trim();
-      localStorage.setItem(CHAVE, JSON.stringify(valores));
-      document.querySelectorAll(`[data-campo="${campo.dataset.campo}"]`).forEach(c => { if (c !== campo) c.value = campo.value; });
-      document.querySelectorAll('.pt-item:not(.breve)').forEach(montar);
-    });
-  });
-  montar(item);
-});
-
-/* ---------- Abrir prompt ---------- */
-document.querySelectorAll('.pt-abrir').forEach(btn => btn.addEventListener('click', () => {
-  const aberto = btn.closest('.pt-prompt').classList.toggle('aberto');
-  btn.textContent = aberto ? 'Fechar prompt' : 'Abrir prompt';
-  btn.setAttribute('aria-expanded', aberto);
-}));
-
-/* ---------- Copiar ---------- */
-document.querySelectorAll('.pt-copiar').forEach(btn => btn.addEventListener('click', async () => {
-  const texto = btn.closest('.pt-prompt').querySelector('.pt-texto').textContent.trim();
-  try { await navigator.clipboard.writeText(texto); }
-  catch (e) {
-    const ta = document.createElement('textarea'); ta.value = texto; document.body.appendChild(ta);
-    ta.select(); document.execCommand('copy'); ta.remove();
-  }
-  const rotulo = btn.querySelector('span');
-  rotulo.textContent = 'Copiado'; btn.classList.add('ok');
-  setTimeout(() => { rotulo.textContent = 'Copiar'; btn.classList.remove('ok'); }, 1800);
-}));
-
-/* ---------- Baixar a metodologia em Word (.doc gerado no navegador, já com o tema) ---------- */
-function baixarWord(item) {
-  const corpo = item.querySelector('.pt-corpo').cloneNode(true);
-  corpo.querySelectorAll('.pt-perso, .pt-baixa, .pt-acoes').forEach(n => n.remove());
-  corpo.querySelectorAll('.pt-m').forEach(m => {
-    const h = m.querySelector('h4'); h.textContent = `Momento ${m.dataset.n} · ${h.textContent}`;
-    const ia = m.querySelector('.pt-ia');
-    if (ia) ia.outerHTML = `<span>Uso da IA: ${ia.querySelector('span').textContent}</span>`;
-  });
-  corpo.querySelectorAll('.pt-mmeta').forEach(d => { d.innerHTML = [...d.children].map(c => c.textContent).join(' · '); });
-  corpo.querySelectorAll('.pt-nota b').forEach(b => { b.textContent = b.textContent + (/[?!.]$/.test(b.textContent) ? ' ' : ': '); });
-  corpo.querySelectorAll('.pt-riscos b').forEach(b => { b.insertAdjacentHTML('afterend', '<br>'); });
-  corpo.querySelectorAll('.pt-texto .v, .pt-texto .aluno').forEach(s => s.outerHTML = s.textContent);
-  corpo.querySelectorAll('.pt-texto').forEach(t => { t.innerHTML = esc(t.textContent).replace(/\n/g, '<br>'); });
-  corpo.querySelectorAll('ol.pt-linha').forEach(ol => { ol.outerHTML = ol.outerHTML.replace(/<(\/?)(ol|li)\b/g, '<$1div'); });
-  /* No Word, cada prompt vira uma caixa marcada como "Prompt para copiar" */
-  corpo.querySelectorAll('.pt-prompt').forEach(p => {
-    const rotulo = p.querySelector('.pt-ph small').textContent;
-    const texto = p.querySelector('.pt-texto').innerHTML;
-    p.outerHTML = `<table width="100%" cellspacing="0" cellpadding="10" style="border-collapse:collapse;margin:8pt 0;page-break-inside:avoid"><tr style="page-break-inside:avoid"><td style="background:#eef1ee;border-left:3pt solid #4c6763;padding:8pt 12pt">
-<p class="prh"><b>Prompt para copiar</b> · ${rotulo}</p>
-<p class="prt">${texto}</p></td></tr></table>`;
-  });
-
-  const linhas = [
-    valores.tema ? `<b>Tema:</b> ${esc(valores.tema)}` : '',
-    valores.nivel ? `<b>Nível de ensino:</b> ${esc(valores.nivel)}` : '',
-    valores.contexto ? `<b>Contexto:</b> ${esc(valores.contexto)}` : ''
-  ].filter(Boolean).join('<br>');
-  const titulo = item.dataset.titulo;
-  const html = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
-<head><meta charset="utf-8"><title>${esc(titulo)}</title>
-<style>
-@page{margin:2.2cm}
-body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#34413e;line-height:1.45}
-h1{font-family:Georgia,serif;font-weight:normal;font-size:24pt;color:#34413e;margin:0 0 4pt}
-h3{font-family:Calibri,Arial,sans-serif;font-size:10pt;letter-spacing:1.5pt;text-transform:uppercase;color:#4c6763;border-top:1px solid #cfd5d1;padding-top:8pt;margin:18pt 0 6pt}
-h4{font-family:Georgia,serif;font-weight:normal;font-size:13pt;color:#34413e;margin:12pt 0 2pt}
-.prh,.prt{page-break-after:avoid}
-.prh{font-size:8.5pt;letter-spacing:1pt;text-transform:uppercase;color:#4c6763;margin:0 0 4pt}
-.prt{margin:0;color:#34413e}
-.pt-q{font-family:Georgia,serif;font-style:italic;color:#3b5450}
-.pt-mmeta{font-size:9pt;color:#6e7771}
-.pt-nota{font-style:italic;color:#6b5146}
-ol,ul{margin-top:4pt}
-.cab{color:#6e7771;font-size:10pt;margin-bottom:14pt}
-.rod{margin-top:24pt;font-size:9pt;color:#6e7771;border-top:1px solid #cfd5d1;padding-top:6pt}
-</style></head>
-<body>
-<p class="cab">Metodologia ativa com IA</p>
-<h1>${esc(titulo)}</h1>
-<p>${linhas || 'Preencha o tema e a turma na página para ajustar os prompts.'}</p>
-${corpo.innerHTML}
-<p class="rod">Material de Isaac Brasil · isaacbrasil.com.br/praticas/#${item.id}</p>
-</body></html>`;
-  const blob = new Blob(['﻿', html], { type: 'application/msword' });
-  const a = document.createElement('a');
-  const sufixo = valores.tema ? '-' + valores.tema.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') : '';
-  a.href = URL.createObjectURL(blob);
-  a.download = `metodologia-${item.id}${sufixo}.doc`;
-  document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-}
-document.querySelectorAll('[data-baixar]').forEach(b => b.addEventListener('click', () => baixarWord(b.closest('.pt-item'))));
-
-/* ---------- Seções: link direto (#pbl) abre a prática; "em breve" não abre ---------- */
-document.querySelectorAll('.pt-item.breve > summary').forEach(s => s.addEventListener('click', e => e.preventDefault()));
-document.querySelectorAll('.pt-item:not(.breve)').forEach(d => d.addEventListener('toggle', () => {
-  if (d.open) history.replaceState(null, '', '#' + d.id);
-}));
-function abrirPeloLink() {
-  const alvo = location.hash && document.getElementById(location.hash.slice(1));
-  if (alvo && alvo.classList.contains('pt-item') && !alvo.classList.contains('breve')) {
-    alvo.open = true;
-    setTimeout(() => alvo.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60);
-  }
-}
-addEventListener('hashchange', abrirPeloLink);
-abrirPeloLink();
+/* Links antigos (praticas/#pbl) levam à página da metodologia */
+(function(){var m={"pbl": "pbl", "sala-invertida": "sala-de-aula-invertida", "peer-instruction": "peer-instruction", "estudo-de-caso": "estudo-de-caso", "juri-simulado": "juri-simulado"},h=location.hash.slice(1);if(m[h])location.replace(m[h]+'/');})();
 </script>
 
 </body>

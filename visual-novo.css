@@ -200,3 +200,32 @@ body.v2.plano header{position:sticky;top:0}
 /* blocos em gelo sem sombra, como na Palestra e na Oficina */
 .v2 .e-card,.v2 .e-card:hover,.v2 #contato .contact-box,.v2 #sobre .credentials,.v2 #sobre .sobre-reflexoes .ideas-grid{box-shadow:none}
 @media(max-width:760px){.v2 .section-head h2 br{display:none}}
+
+/* ---------- Práticas: lista com links e página de cada metodologia ---------- */
+.pt-link{display:grid;grid-template-columns:84px 1fr 44px;align-items:center;gap:20px;padding:28px 0 26px;color:inherit;text-decoration:none}
+.pt-link:hover .pt-t{color:var(--teal-dark)}
+.pt-seta::before{content:"";width:9px;height:9px;background:none;border-top:1.5px solid var(--ink);border-right:1.5px solid var(--ink);transform:translate(-65%,-50%) rotate(45deg)}
+.pt-seta::after{display:none}
+.pt-link:hover .pt-seta{background:var(--ink)}
+.pt-link:hover .pt-seta::before{border-color:#fff}
+.pt-unica>summary{cursor:default;grid-template-columns:84px 1fr}
+.pt-unica .pt-x{display:none}
+.pt-unica .pt-t{font-size:clamp(28px,3.4vw,40px)}
+.pt-voltar{display:inline-flex;align-items:center;gap:10px;font:600 13px var(--sans);color:var(--teal-dark);text-decoration:none}
+.pt-voltar::before{content:"";width:7px;height:7px;border-left:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg)}
+.pt-voltar:hover{text-decoration:underline;text-underline-offset:3px}
+nav.pt-outras{display:block;gap:0;font-size:inherit;order:0;width:auto;justify-content:normal;height:auto;max-width:none;border:0;color:inherit;flex-wrap:nowrap}
+.pt-outras{margin:16px 0 80px;background:var(--gelo);border-radius:24px;padding:30px 32px 18px}
+.pt-outras h2{font:700 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 6px}
+.pt-outras ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+.pt-outras a{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid #dfe5e2;color:inherit;text-decoration:none}
+.pt-outras .pt-n{font:700 13px var(--sans);letter-spacing:.1em;color:var(--clay)}
+.pt-outras b{display:block;font:700 17px/1.3 var(--sans);color:var(--ink);letter-spacing:-.01em}
+.pt-outras small{display:block;font-size:14px;line-height:1.45;color:var(--texto);margin-top:3px}
+.pt-outras a:hover b{color:var(--teal-dark)}
+@media(max-width:760px){
+  .pt-link{grid-template-columns:44px 1fr auto;gap:12px;padding:20px 0 18px}
+  .pt-unica>summary{grid-template-columns:44px 1fr}
+  .pt-outras{padding:22px 20px 10px;margin-bottom:56px}
+  .pt-outras ul{grid-template-columns:1fr}
+}
