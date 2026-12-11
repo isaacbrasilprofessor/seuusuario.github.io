@@ -229,3 +229,12 @@ nav.pt-outras{display:block;gap:0;font-size:inherit;order:0;width:auto;justify-c
   .pt-outras{padding:22px 20px 10px;margin-bottom:56px}
   .pt-outras ul{grid-template-columns:1fr}
 }
+
+/* ---------- Sobre: foto no topo, sem texto (mesmo tratamento de Palestra e Oficina) ---------- */
+.v2.plano .sobre-hero{padding:0;min-height:min(62vh,600px)}
+.v2 .sobre-hero .p-hero-bg img{object-position:right top}
+.v2 .sobre-hero::after{display:none}
+@media (max-width:760px){
+  .v2.plano .sobre-hero{min-height:70vh}
+  .v2 .sobre-hero .p-hero-bg img{object-position:center top}
+}
